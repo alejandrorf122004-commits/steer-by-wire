@@ -11,7 +11,7 @@ directamente por CAN.
 
 - **Volante con AS5600.** El sensor lee el giro y la Raspberry Pi lo convierte en una posición para el motor. La prueba de agosto quedó grabada y sirve como punto de partida.
 - **Mando GameSir.** Se usó para comparar la respuesta de la dirección y ajustar el centro, los topes y la sensibilidad del joystick. El montaje posterior trabajó con el nodo CAN 5. [Notas de funcionamiento](docs/funcionamiento-direccion-gamesir.md)
-- **Mecánica y electrónica.** El repositorio reúne el soporte de la caja de dirección, los ensambles y el diseño de la placa de interfaz. [Archivos de hardware](hardware/)
+- **Mecánica y electrónica.** El repositorio reúne el soporte de la caja de dirección, los ensambles y el diseño de la placa de interfaz. [Archivos de hardware](hardware/) · [Vista del soporte AS5600](hardware/cad/parts/README.md#soporte-del-sensor-as5600)
 
 La [comparación entre el mando y el AS5600](docs/diagnostics/as5600_vs_mando_2026-10-13.md) registra qué se midió y qué problemas aparecieron durante las pruebas. Las [notas de servicios](systemd/README.md) indican qué archivos se conservaron de la Raspberry Pi y qué falta para reproducir el montaje.
 

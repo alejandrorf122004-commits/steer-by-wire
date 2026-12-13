@@ -5,9 +5,19 @@ Esta carpeta guarda las piezas CAD nativas del proyecto.
 ## Piezas actuales
 
 - `SBW-001_as5600-sensor-mount_v01.SLDPRT`
+- `SBW-001_as5600-sensor-mount_v02.SLDPRT`
+- `SBW-001_steering-wheel_v01.SLDPRT`
 - `SBW-001_support-motor_v01.SLDPRT`
 - `SBW-002_bearing-mount_v01.SLDPRT`
 - `SBW-003_magnet-holder_v01.SLDPRT`
+- `SBW-003_magnet-holder_v02.SLDPRT`
+
+## Soporte del sensor AS5600
+
+Vista del soporte montado en el conjunto del volante. El archivo de SolidWorks
+está en [Ensamblaje1.SLDASM](Ensamblaje1.SLDASM).
+
+![Vista en SolidWorks del conjunto con el soporte del sensor AS5600](as5600-sensor-mount-preview.png)
 
 ## Soporte motor v01
 
