@@ -8,7 +8,7 @@ El archivo de sesión de Proteus (*.workspace) queda excluido por ser estado del
 ## Pendiente: recuperar la copia de Raspberry Pi
 
 El chat «Revisar chat de steer-by-wire» del 8 de octubre y
-`estado-actual-sbw-profesor-claude.md` describen estos archivos, ausentes en Windows:
+`estado-actual-sbw.md` describen estos archivos, ausentes en Windows:
 
 - `tools/as5600_steer_hold.py`
 - `tools/as5600_steer.py`

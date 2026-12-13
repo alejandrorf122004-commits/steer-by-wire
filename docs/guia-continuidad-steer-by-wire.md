@@ -1,13 +1,13 @@
-# Handoff para trabajar el steer-by-wire en Claude
+# Guía de continuidad del proyecto steer-by-wire
 
 Fecha de corte: 2026-09-25  
 Repositorio local: `C:\Users\Admin\Desktop\PORTFOLIO\Steer-by-wire`  
 Raspberry Pi: usuario `cnvte11`, host habitual `raspberrypi.local`  
 Ruta en Raspberry: `~/Documentos/steer-by-wire`
 
-## Prompt corto para pegar en Claude
+## Prioridades del seguimiento con AS5600
 
-Estoy trabajando en un prototipo de banco steer-by-wire. Usa Raspberry Pi Zero 2 W, AS5600 por I2C, MCP2515 CAN HAT, controlador UIM342 nodo 13 y motor UIM4247CM con reduccion 50:1. Lee todo este archivo primero. El archivo principal actual es `tools/steer_by_wire_follow_runtime.py`. Necesito ayuda para estabilizar el modo `follow`: mapear AS5600 a limites guardados del motor, filtrar ruido del sensor, evitar fallas falsas de iman, y ajustar velocidad/seguimiento sin perder seguridad de banco. No propongas cambios sin explicar que archivo tocar y que comando probar en la Raspberry.
+El archivo principal de esta etapa es `tools/steer_by_wire_follow_runtime.py`. El trabajo se centró en asignar el recorrido del AS5600 a los límites guardados del motor, filtrar el ruido del sensor y ajustar la velocidad y el seguimiento en banco. Para cada cambio, conviene registrar el archivo modificado y el comando utilizado en la Raspberry Pi.
 
 ## Resumen del sistema
 
@@ -638,7 +638,7 @@ Hay cambios locales no necesariamente commiteados. Estado visto:
  ?? varios archivos CAD/STL nuevos
 ```
 
-Si Claude o el profesor van a editar, primero revisar:
+Antes de editar, revisar el estado del repositorio y los cambios locales:
 
 ```bash
 git status --short
@@ -678,7 +678,7 @@ Gerber:
 hardware/pcb/SBW-PCB-001_as5600-rpi-power-interface/gerber/v01 - CADCAM.ZIP
 ```
 
-## Siguiente tarea recomendada para Claude/profesor
+## Siguientes pruebas de banco
 
 1. Revisar `tools/steer_by_wire_follow_runtime.py`.
 2. Confirmar que `follow` no aborta por iman invalido.
