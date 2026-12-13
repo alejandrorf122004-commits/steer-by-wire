@@ -16,4 +16,6 @@ Para cambiar la orientación del cobre entre cortes, imprimimos un bloque cuadra
 - [Detalle del hilo y el montaje](detalle-del-hilo.jpg)
 - [Detalle del posicionador y la sujeción](detalle-del-posicionador.jpg)
 
-Queda pendiente incorporar el archivo CAD del bloque de posicionamiento.
+El archivo CAD del bloque de posicionamiento ya no está disponible. Las fotos conservan el registro del montaje.
+
+El [7 de septiembre se usó el electrodo para mecanizar el acople](../2026-09-07/README.md).
