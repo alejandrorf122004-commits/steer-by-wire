@@ -4,10 +4,10 @@ Carpeta con material visual del montaje y pruebas del 4 de agosto de 2026.
 
 ## Archivos
 
-- [evidence-01.png](evidence-01.png)
-- [evidence-02.png](evidence-02.png)
-- [evidence-03.png](evidence-03.png)
-- [WhatsApp Video 2026-08-04 at 9.38.31 PM.mp4](WhatsApp Video 2026-08-04 at 9.38.31 PM.mp4)
+- [Montaje de banco, vista 1](montaje-banco-01.png)
+- [Montaje de banco, vista 2](montaje-banco-02.png)
+- [Montaje de banco, vista 3](montaje-banco-03.png)
+- [Video de la prueba de banco](video-prueba-banco.mp4)
 
 ## Uso recomendado
 

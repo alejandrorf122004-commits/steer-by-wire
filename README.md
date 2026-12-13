@@ -7,6 +7,13 @@ directamente por CAN.
 > Estado: prototipo funcional de banco. No esta validado para uso en un
 > vehiculo ni reemplaza una arquitectura de seguridad automotriz.
 
+## Cierre de la v1
+
+El proyecto pasó de las pruebas de banco a una demostración con el sistema montado en el carro. Entre las configuraciones probadas, GameSir fue la que mejor funcionó en la práctica. El registro de la v1 queda como punto de partida para la v2.
+
+- [Video del carro en movimiento con GameSir](docs/evidence/gamesir-carro-v1/README.md)
+- [Bitácora completa de la v1](docs/evidence/README.md)
+
 ## Qué se probó
 
 - **Volante con AS5600.** El sensor lee el giro y la Raspberry Pi lo convierte en una posición para el motor. La prueba de agosto quedó grabada y sirve como punto de partida.
