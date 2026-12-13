@@ -19,6 +19,8 @@ está en [Ensamblaje1.SLDASM](Ensamblaje1.SLDASM).
 
 ![Vista en SolidWorks del conjunto con el soporte del sensor AS5600](as5600-sensor-mount-preview.png)
 
+[Fotos del soporte y el portaimán montados en el volante](../../../docs/evidence/montaje-as5600-volante/README.md).
+
 ## Soporte motor v01
 
 La pieza `SBW-001_support-motor_v01.SLDPRT` es la primera version del soporte
