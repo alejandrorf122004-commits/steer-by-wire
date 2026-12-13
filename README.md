@@ -1,4 +1,4 @@
-# Steer-by-Wire Portfolio
+# Prototipo de dirección steer-by-wire
 
 Prototipo de banco para estudiar una direccion steer-by-wire con Raspberry Pi
 Zero 2 W, sensor magnetico AS5600, pantalla OLED y un actuador UIM conectado
@@ -7,7 +7,15 @@ directamente por CAN.
 > Estado: prototipo funcional de banco. No esta validado para uso en un
 > vehiculo ni reemplaza una arquitectura de seguridad automotriz.
 
-## Demostracion actual
+## Qué se probó
+
+- **Volante con AS5600.** El sensor lee el giro y la Raspberry Pi lo convierte en una posición para el motor. La prueba de agosto quedó grabada y sirve como punto de partida.
+- **Mando GameSir.** Se usó para comparar la respuesta de la dirección y ajustar el centro, los topes y la sensibilidad del joystick. El montaje posterior trabajó con el nodo CAN 5. [Notas de funcionamiento](docs/funcionamiento-direccion-gamesir.md)
+- **Mecánica y electrónica.** El repositorio reúne el soporte de la caja de dirección, los ensambles y el diseño de la placa de interfaz. [Archivos de hardware](hardware/)
+
+La [comparación entre el mando y el AS5600](docs/diagnostics/as5600_vs_mando_2026-10-13.md) registra qué se midió y qué problemas aparecieron durante las pruebas. Las [notas de servicios](systemd/README.md) indican qué archivos se conservaron de la Raspberry Pi y qué falta para reproducir el montaje.
+
+## Demostración de banco del 5 de agosto
 
 La cadena completa validada el 5 de agosto de 2026 es:
 
@@ -25,7 +33,7 @@ actuador aumenta cuando el volante se mueve mas rapido.
 
 [Ver video de la prueba de seguimiento](docs/evidence/2026-08-05/bench-follow-as5600-uim342.mp4)
 
-## Estado validado
+## Resultados del montaje AS5600 de agosto
 
 - AS5600 y OLED compartiendo el bus I2C.
 - HAT WVS-14882 con MCP2515 y oscilador de 12 MHz.
@@ -121,6 +129,9 @@ error de seguimiento y respuesta a baja velocidad.
   protecciones y modo continuo.
 - `tools/steer_by_wire_runtime.py`: ruta heredada RS232/UIM2513 conservada como
   respaldo.
+- `tools/gamepad_steer.py`: versión local del control de dirección con GameSir.
+- `tools/throttle_manual_sender.py`: emisor por red del gatillo RT.
+- `tools/as5600_steer_hold.py` y `tools/as5600_steer_feedback.py`: variantes del seguimiento usadas durante el desarrollo.
 
 ## Pruebas de software
 
@@ -132,7 +143,8 @@ python3 tests/test_steer_by_wire_follow_runtime.py
 ## Estructura
 
 - `docs/`: arquitectura, decisiones, manuales y evidencia.
-- `hardware/`: CAD, piezas y ensambles mecanicos.
+- `hardware/`: CAD, piezas, ensambles mecánicos y diseño de PCB.
+- `systemd/`: unidades de arranque conservadas como referencia.
 - `tests/`: pruebas del protocolo CAN y del seguimiento.
 - `thesis-latex/`: estructura academica del proyecto.
 - `tools/`: runtimes y utilidades de banco.

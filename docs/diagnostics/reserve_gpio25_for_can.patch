@@ -1,0 +1,11 @@
+--- completo.py
++++ completo.py
+@@ -16,7 +16,7 @@
+ GPIO.setwarnings(False)
+ GPIO.setmode(GPIO.BOARD)
+-GPIO.setup(22, GPIO.OUT, initial=GPIO.LOW)  # MOTOR
++# GPIO25 (BOARD 22) is reserved for the CAN HAT interrupt.
+ GPIO.setup(26, GPIO.OUT, initial=GPIO.LOW)  # BOMBA
+ GPIO.setup(24, GPIO.OUT, initial=GPIO.LOW)  # BOCINA
+ GPIO.setup(32, GPIO.OUT)  #Servo
+ GPIO.setup(36, GPIO.IN, pull_up_down=GPIO.PUD_DOWN)  #Sensor optico

@@ -13,6 +13,14 @@ lea rapido y sin perder el hilo tecnico.
 6. [Evaluacion del HAT MCP2515 RS485/CAN](hat-wvs-14882-evaluacion.md)
 7. [Manuales del proyecto](manuals/README.md)
 8. [Seguimiento directo AS5600-CAN-UIM342](direct-can-follow-runtime.md)
+9. [Dirección con GameSir y referencias de calibración](funcionamiento-direccion-gamesir.md)
+
+## Bitácora de pruebas
+
+- [Comparación entre AS5600 y GameSir](diagnostics/as5600_vs_mando_2026-10-13.md)
+- [Ajustes del AS5600 y observaciones al girar despacio](diagnostics/as5600_solucion_validada_2026-10-13.md)
+- [Lectura y recuperación de alarmas del UIM342](borrar-error-can-direccion.md)
+- [Servicios de la Raspberry Pi](../systemd/README.md)
 
 ## Archivos de apoyo
 
