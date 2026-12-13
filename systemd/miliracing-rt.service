@@ -1,0 +1,17 @@
+[Unit]
+Description=MiliRacing GameSir RT throttle sender
+Wants=network-online.target
+After=network-online.target steer-gamesir.service
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+WorkingDirectory=/home/cnvte11/Documentos/steer-by-wire
+ExecStart=/home/cnvte11/Documentos/steer-by-wire/.venv/bin/python -u tools/throttle_sender.py --host 192.168.43.77 --axis-rt 5 --amin -32767 --amax 32767 --axis-dpad-y 7 --sp-inicial 10
+Restart=always
+RestartSec=3
+KillSignal=SIGTERM
+TimeoutStopSec=3
+
+[Install]
+WantedBy=multi-user.target

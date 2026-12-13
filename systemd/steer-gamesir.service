@@ -1,0 +1,18 @@
+[Unit]
+Description=GameSir steer-by-wire motor ID 5
+Wants=network-online.target
+Requires=steer-home-on-boot.service
+After=network-online.target steer-home-on-boot.service
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+WorkingDirectory=/home/cnvte11/Documentos/steer-by-wire
+ExecStart=/home/cnvte11/Documentos/steer-by-wire/.venv/bin/python -u tools/gamepad_blind.py --confirm BANCO_LIBRE --node-id 5 --mode steer --max-pps 48000 --start-pos 0 --accel-ms 150 --kp 20 --min-cmd-interval 0.025 --max-seconds 0 --limits-file .sbw_blind_limits.json
+Restart=always
+RestartSec=3
+KillSignal=SIGTERM
+TimeoutStopSec=8
+
+[Install]
+WantedBy=multi-user.target

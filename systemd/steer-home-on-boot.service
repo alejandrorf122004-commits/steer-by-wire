@@ -1,0 +1,20 @@
+[Unit]
+Description=Clear recoverable UIM342 status and home steering to saved center
+Wants=network-online.target
+After=network-online.target systemd-modules-load.service
+Before=steer-gamesir.service
+StartLimitIntervalSec=0
+
+[Service]
+Type=oneshot
+User=root
+WorkingDirectory=/home/cnvte11/Documentos/steer-by-wire
+ExecStart=/home/cnvte11/Documentos/steer-by-wire/.venv/bin/python -u tools/home_motor_on_boot.py
+TimeoutStartSec=90
+RemainAfterExit=yes
+Restart=on-failure
+RestartSec=10
+RestartPreventExitStatus=2
+
+[Install]
+WantedBy=multi-user.target
