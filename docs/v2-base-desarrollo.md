@@ -2,13 +2,13 @@
 
 Actualizado el 15 de diciembre de 2026. El proyecto está en preparación de banco y definición de arquitectura.
 
-## Qué quiero desarrollar
+## Objetivos de desarrollo
 
-En esta versión quiero mejorar la medición del volante, utilizar un actuador de dirección con mayor margen y estudiar feedback activo. También quiero preparar un modo simulador y perfiles de resistencia suave, normal y deportivo.
+Esta versión busca mejorar la medición del volante, utilizar un actuador de dirección con mayor margen y estudiar feedback activo. También se prevé preparar un modo simulador y perfiles de resistencia suave, normal y deportivo.
 
-Voy a desarrollar el software desde cero. Conservo la v1 como registro de resultados y para recuperar la configuración anterior si hace falta. Antes de conectar los motores revisaré los servicios de arranque de la Pi.
+El software se desarrollará desde cero. Se conserva la v1 como registro de resultados y para recuperar la configuración anterior si hace falta. Antes de conectar los motores se revisarán los servicios de arranque de la Pi.
 
-Hasta aproximadamente febrero de 2027 trabajaré en banco porque no tengo acceso al carro. Las pruebas de banco tendrán sus propios criterios de aceptación; la validación en el vehículo queda para una etapa posterior.
+Hasta aproximadamente febrero de 2027 el trabajo se realizará en banco, por disponibilidad del vehículo. Las pruebas de banco tendrán sus propios criterios de aceptación; la validación en el vehículo queda para una etapa posterior.
 
 ## Hardware disponible
 
@@ -18,24 +18,24 @@ Hasta aproximadamente febrero de 2027 trabajaré en banco porque no tengo acceso
 | Comunicaciones | RS485 CAN HAT Rev2.1, cristal marcado 12.000 MHz | Identificar transceptor y verificar configuración |
 | Dirección | UIM5756CM con EG23-G20-D8, 20:1 | Identificar controlador y firmware; medir respuesta |
 | Feedback experimental | UIM4247CM con UIM342H02P | Comparar transmisión directa y EG17-G50, 50:1 |
-| Medición principal | Same Sky AMT212F-V | Llegó al casillero en Doral; espero tenerlo en banco en 3–4 días |
+| Medición principal | Same Sky AMT212F-V | Llegó al casillero en Doral; llegada al banco estimada en 3–4 días |
 | Alimentación provisional | DVE 12 V/2 A y Bose 12 V/1,8 A en serie | Medir comportamiento y consumo antes de ampliar las pruebas |
 
-Ya utilicé las dos fuentes en serie con un motor por vez y sin carga. Funcionaron bien en esas pruebas, aunque no guardé mediciones completas. En v1 observé aproximadamente 1 A como máximo con el NEMA17, reductora y carga de dirección. Esa referencia no determina el consumo del NEMA23 ni el de ambos motores juntos.
+Las dos fuentes ya se utilizaron en serie con un motor por vez y sin carga, con funcionamiento satisfactorio. Faltan registros completos de esas pruebas. En v1 se observó aproximadamente 1 A como máximo con el NEMA17, reductora y carga de dirección. Esa referencia no determina el consumo del NEMA23 ni el de ambos motores juntos.
 
 ## Decisiones de arquitectura
 
-Separaré adquisición de datos, control de dirección, feedback, supervisión, calibración y registro. Por ahora son responsabilidades lógicas; todavía tengo que decidir lenguaje, procesos, interfaces y frecuencias.
+La arquitectura separará adquisición de datos, control de dirección, feedback, supervisión, calibración y registro. Por ahora son responsabilidades lógicas; quedan por definir lenguaje, procesos, interfaces y frecuencias.
 
-Cada medición deberá incluir unidad, origen, tiempo y validez. Quiero registrar órdenes, posiciones, eventos y configuración para poder reproducir errores y comparar cambios.
+Cada medición deberá incluir unidad, origen, tiempo y validez. Se registrarán órdenes, posiciones, eventos y configuración para poder reproducir errores y comparar cambios.
 
-El AMT será el sensor principal del volante. Investigaré la lectura del encoder del motor como segunda medida. El desacuerdo entre sensores puede ayudar a detectar un fallo, pero tendré que estudiar también sus referencias y fallos comunes.
+El AMT será el sensor principal del volante. Es necesario comprobar la lectura del encoder del motor para evaluar su uso como segunda medida. El desacuerdo entre sensores puede ayudar a detectar un fallo, aunque es necesario estudiar también sus referencias y fallos comunes.
 
-El control de torque firmado del UIM sigue sin confirmar. Antes de decidir cómo generar feedback necesito comprobar qué mide y qué permite ordenar el controlador. La Pi tampoco resuelve por sí sola la supervisión independiente y la inhibición de potencia.
+El control de torque firmado del UIM sigue sin confirmar. Antes de definir el control de feedback se comprobará qué mide el controlador y qué órdenes admite. La Pi tampoco resuelve por sí sola la supervisión independiente y la inhibición de potencia.
 
 ## Volante y autoría
 
-El diseño original «Manubrio 2» es de mi compañera Laura Daniela, estudiante de Ingeniería Mecatrónica. Tengo pendiente confirmar sus apellidos. Los modelos de fabricantes mantienen sus créditos. Los demás desarrollos propios del proyecto son míos salvo que indique otra colaboración.
+El diseño original «Manubrio 2» es de Laura Daniela, estudiante de Ingeniería Mecatrónica. Está pendiente confirmar sus apellidos. Los modelos de fabricantes mantienen sus créditos. Los demás desarrollos propios corresponden a Alejandro Ramírez Forero, salvo que se indique otra colaboración.
 
 El ancho medido en CAD es aproximadamente 253,33 mm y el radio preliminar de agarre es 118,94 mm. El recorrido previsto es ±90°. Faltan masa, inercia, materiales y diseño definitivo del montaje.
 
@@ -43,13 +43,13 @@ Los [archivos y su procedencia](../hardware/cad/assemblies/steering-wheel-v2/REA
 
 ## Trabajo previsto
 
-Quiero incorporar registro sincronizado, calibración verificable, perfiles de feedback, medición en la salida real de dirección, supervisión independiente y ensayos con carga y fallos controlados. Más adelante estudiaré medición de torque, reproducción de registros y conexión a simuladores. Cada incorporación dependerá de los resultados anteriores.
+Se prevé incorporar registro sincronizado, calibración verificable, perfiles de feedback, medición en la salida real de dirección, supervisión independiente y ensayos con carga y fallos controlados. En etapas posteriores se estudiarán medición de torque, reproducción de registros y conexión a simuladores. Cada incorporación dependerá de los resultados anteriores.
 
-Para cada decisión registraré el requisito, las alternativas, el cálculo o fundamento, la prueba y su resultado. Quiero poder explicar tanto la arquitectura como sus límites con datos del proyecto.
+Para cada decisión se registrarán el requisito, las alternativas, el cálculo o fundamento, la prueba y su resultado. La documentación permitirá justificar la arquitectura y sus límites con datos del proyecto.
 
 ## Próximo paso
 
-El miércoles 16 revisaré la Raspberry Pi con la potencia de los motores desconectada. Después identificaré cada controlador por separado y prepararé los primeros ensayos limitados. La [hoja de ruta](plan-semanal-v2-2026-12-14.md) contiene la secuencia propuesta.
+El miércoles 16 se revisará la Raspberry Pi con la potencia de los motores desconectada. Después se identificará cada controlador por separado y se prepararán los primeros ensayos limitados. La [hoja de ruta](plan-semanal-v2-2026-12-14.md) contiene la secuencia propuesta.
 
 ## Documentación
 
@@ -60,4 +60,4 @@ El miércoles 16 revisaré la Raspberry Pi con la potencia de los motores descon
 
 Las fichas específicas indican torque de retención de 0,44 y 1,2 N·m para los motores. Difieren de las páginas de producto consultadas inicialmente. Con las relaciones de reducción y eficiencia ilustrativa del 94 %, la comparación calculada es 20,68 frente a 22,56 N·m, aproximadamente +9,1 %. Esto no demuestra torque dinámico; la reductora EG17 tiene límites de 10 N·m admisibles y 20 momentáneos.
 
-Los reportes para el dashboard se prepararán cuando decida actualizarlo, en docs/reports/dashboard/, con avances, pendientes, evidencia y fechas. La raíz contiene el trabajo activo de v2 y archive/v1 conserva el desarrollo anterior.
+Los reportes para el dashboard se prepararán al solicitar una actualización, en docs/reports/dashboard/, con avances, pendientes, evidencia y fechas. La raíz contiene el trabajo activo de v2 y archive/v1 conserva el desarrollo anterior.

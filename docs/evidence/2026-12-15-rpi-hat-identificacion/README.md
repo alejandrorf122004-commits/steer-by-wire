@@ -2,7 +2,7 @@
 
 Registro del 15 de diciembre de 2026.
 
-Mantengo la Raspberry Pi Zero 2 W que utilicé en v1. La fotografía recibida muestra el HAT, no la Pi.
+Se conserva la Raspberry Pi Zero 2 W utilizada en v1. La fotografía recibida muestra el HAT, no la Pi.
 
 La serigrafía visible identifica RS485 CAN HAT Rev2.1, bornes CAN H/L y RS485 B/A, y selectores de terminación 120R. No se fija posición eléctrica de los selectores ni frecuencia del cristal a partir de esta foto. El repositorio lo identifica previamente como Waveshare WVS-14882; la foto no muestra referencia comercial ni marca suficientes para confirmar por sí sola ese código.
 

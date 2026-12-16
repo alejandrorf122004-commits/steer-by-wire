@@ -4,7 +4,7 @@ Actualizada el martes 15. Sustituye el calendario propuesto el 13; no atribuye a
 
 ## Estado confirmado
 
-Tengo ambos motores, las reductoras, la caja de dirección, la Pi y el HAT. Ya registré sus etiquetas y las fuentes disponibles. Falta revisar la Pi, identificar el controlador de dirección y preparar el instrumental. El AMT está en el casillero de Doral. Voy a caracterizar este equipo antes de comprar otro actuador de feedback.
+Están disponibles ambos motores, las reductoras, la caja de dirección, la Pi y el HAT. Sus etiquetas y las fuentes disponibles ya están registradas. Falta revisar la Pi, identificar el controlador de dirección y preparar el instrumental. El AMT está en el casillero de Doral. La caracterización del equipo precederá a la selección de otro actuador de feedback.
 
 ## Objetivo semanal
 

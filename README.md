@@ -1,8 +1,8 @@
 # Steer-by-Wire v2
 
-En esta segunda versión de mi proyecto desarrollo una dirección por cable con medición absoluta del volante, un actuador de dirección por CAN y feedback activo en estudio.
+En esta segunda versión se desarrolla una dirección por cable con medición absoluta del volante, un actuador de dirección por CAN y feedback activo en estudio.
 
-Estado al 15 de diciembre de 2026: identificación de hardware, definición de arquitectura y preparación del banco. Las pruebas físicas v2 siguen pendientes. Voy a desarrollar el software desde cero.
+Estado al 15 de diciembre de 2026: identificación de hardware, definición de arquitectura y preparación del banco. Las pruebas físicas v2 siguen pendientes. El software se desarrollará desde cero.
 
 ## Comenzar aquí
 
@@ -39,4 +39,4 @@ Revisar la Raspberry Pi con la potencia de motores desconectada, documentar serv
 
 ## Historial
 
-La [v1 archivada](archive/v1/README.md) conserva sus resultados y procedimientos originales. Su estado funcional y sus ensayos no se atribuyen a v2. 
+La [v1 archivada](archive/v1/README.md) conserva sus resultados y procedimientos originales. Su estado funcional y sus ensayos no se atribuyen a v2.
