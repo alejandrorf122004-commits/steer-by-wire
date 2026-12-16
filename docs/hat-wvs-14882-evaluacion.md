@@ -116,3 +116,7 @@ Cuando el HAT este montado, el siguiente objetivo es:
 4. enviar una trama de prueba
 5. adaptar el runtime del proyecto al nuevo enlace CAN
 
+
+## Nota de revisión para v2, 15 de diciembre de 2026
+
+La foto recibida confirma Rev2.1. El ejemplo de 8 MHz anterior es histórico y no debe aplicarse sin verificar el cristal real; existe antecedente de 12 MHz en la instalación v1. La propuesta de adaptar el runtime corresponde a v1 y queda fuera del desarrollo v2, que comienza desde cero. Ver [identificación física](evidence/2026-12-15-rpi-hat-identificacion/README.md).

@@ -55,3 +55,14 @@ por SolidWorks Simulation en la misma carpeta de `parts/`.
 Los archivos de `vendor/` son referencias geometricas. Si es necesario
 corregirlos, se crea una copia en `parts/` con un nombre nuevo y se documenta
 el cambio. Esto conserva el modelo original para comparar dimensiones.
+
+## Atribución pendiente de incorporación v2
+
+El volante mostrado por el usuario en 3DEXPERIENCE con nombre «Manubrio 2»
+fue diseñado por Laura Daniela, estudiante de Ingeniería Mecatrónica.
+Apellidos pendientes de confirmar. El CAD todavía no se ha recibido ni incorporado.
+Al incorporarlo, documentar esta autoría junto al conjunto, su procedencia y revisión;
+distinguir las adaptaciones posteriores del diseño original. Conservar las
+atribuciones existentes de modelos de fabricantes y otros recursos externos.
+
+- [Volante v2: diseño de Laura Daniela](assemblies/steering-wheel-v2/README.md). 3DXML recibido; STEP y revisión geométrica pendientes.
