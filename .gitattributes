@@ -1,0 +1,3 @@
+# Conservar los originales CAD sin conversion de finales de linea.
+*.step -text -diff
+*.STEP -text -diff
