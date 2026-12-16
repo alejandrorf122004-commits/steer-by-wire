@@ -4,7 +4,7 @@ Actualizada el martes 15. Sustituye el calendario propuesto el 13; no atribuye a
 
 ## Estado confirmado
 
-Alejandro ya tiene dos motores, caja de dirección y Raspberry Pi. Referencia del motor nuevo, su driver y reductora siguen sin documentarse. No están confirmados disponibilidad de fuente/HAT/cables/instrumental, acceso a Pi ni llegada del AMT212F-V. No se ha ejecutado ninguna prueba física v2 en este chat. Se pospone compra de feedback hasta caracterizar lo existente.
+Tengo ambos motores, las reductoras, la caja de dirección, la Pi y el HAT. Ya registré sus etiquetas y las fuentes disponibles. Falta revisar la Pi, identificar el controlador de dirección y preparar el instrumental. El AMT está en el casillero de Doral. Voy a caracterizar este equipo antes de comprar otro actuador de feedback.
 
 ## Objetivo semanal
 
@@ -33,10 +33,10 @@ Iniciar la arquitectura de software v2 desde cero, inventariar la plataforma fí
 
 Si faltan condiciones, desplazar actividad conservando secuencia. No comprar nuevo driver, abrir electrónica UIM ni modificar shunts durante esta etapa.
 
-## Primera entrega del usuario
+## Registro del banco
 
 1. Foto general de ambos motores, caja y Pi/HAT, sin energizar.
-2. Fotos legibles de etiquetas del motor nuevo, driver y reductoras; NEMA17 ya identificado como UIM4247CM y EG17-G50 en conversación.
+2. Fotos legibles de etiquetas del motor nuevo, driver y reductoras; NEMA17 ya identificado como UIM4247CM y EG17-G50 en el inventario.
 3. Etiqueta de fuente(s), cables disponibles y confirmación de multímetro/sujeción/corte.
 4. Confirmar si llegó AMT212F-V. Su ausencia no impide comenzar caracterización de actuadores.
 

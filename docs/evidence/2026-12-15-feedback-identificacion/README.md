@@ -1,6 +1,6 @@
 # Identificación del conjunto de feedback
 
-Fotografías aportadas por Alejandro el 15 de diciembre de 2026, copiadas sin modificar desde los archivos recibidos.
+Fotografías del banco tomadas el 15 de diciembre de 2026, copiadas sin modificar desde los archivos recibidos.
 
 - 01-reductora-eg17-g50.png muestra referencia de la reductora.
 - 02-motor-uim4247cm.png muestra modelo y alimentación nominal.

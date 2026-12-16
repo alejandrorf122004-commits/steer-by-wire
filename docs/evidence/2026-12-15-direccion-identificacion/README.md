@@ -1,6 +1,6 @@
 # Identificación del actuador de dirección
 
-Fotos aportadas por Alejandro el 15 de diciembre de 2026, conservadas sin editar.
+Fotografías del banco tomadas el 15 de diciembre de 2026, conservadas sin editar.
 
 - 01-reductora-eg23-g20-d8.jpg muestra conjunto y grabado de reductora.
 - 02-motor-uim5756cm.jpg muestra modelo y alimentación nominal.

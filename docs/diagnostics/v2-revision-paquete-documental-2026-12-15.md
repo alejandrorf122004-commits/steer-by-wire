@@ -2,7 +2,7 @@
 
 ## Archivo y alcance de revisión
 
-La compilación recibida se conserva en [carpeta por fabricante](../manuals/compilacion-2026-12-15/INDICE_Steer_by_Wire_v2.md), con índice original y manifiesto. Los 20 archivos enumerados en SHA256SUMS coinciden con sus hashes. El manual UIM342 coincide byte a byte con la copia existente; se conserva en la compilación para mantener íntegro el paquete recibido. Los originales de Downloads no se movieron.
+La compilación recibida se conserva en [carpeta por fabricante](../manuals/compilacion-2026-12-15/INDICE_Steer_by_Wire_v2.md), con índice original y manifiesto. Los 20 archivos enumerados en SHA256SUMS coinciden con sus hashes. El manual UIM342 coincide byte a byte con la copia existente; se conserva en la compilación para mantener íntegro el paquete recibido. Conservé también los originales descargados.
 
 Se extrajo texto de los 17 PDF para consulta, se revisó el índice completo y se contrastaron los planos específicos de motores/reductoras y la ficha del encoder. No se ha realizado lectura exhaustiva línea a línea de las 674 páginas, revisión geométrica de STEP, ni auditoría del código de ejemplos. Los ejemplos permanecen archivados sin ejecutar y no se adoptan como implementación v2. La integridad SHA-256 no demuestra procedencia oficial por sí sola; las URLs de procedencia son las declaradas en el índice recibido.
 
@@ -13,7 +13,7 @@ Se extrajo texto de los 17 PDF para consulta, se revisó el índice completo y s
 - Fichas originales de EG17-G50 y EG23-G20-D8 recibidas: cierran el pendiente de descarga de esos PDF. Entrada nominal 3000 rpm, máxima 6000; límites de salida 10/20 y 30/60 N·m respectivamente. Duración admisible del pico no especificada.
 - AMT212F-V: 14 bits, una vuelta, RS-485 con velocidad ajustable; fábrica 115200 bps, no 2 Mbps. Resolución 0,02197 grados no equivale a precisión; precisión típica publicada 0,2 grados. Conector y cable de montaje deben comprobarse físicamente.
 - HAT: esquema/manual documentan opciones de cristal y transceptores de generaciones distintas. La revisión Rev2.1 no basta para seleccionar automáticamente oscilador ni ficha de transceptor.
-- El índice recibido afirma que Alejandro confirmó UIM342C en dirección. Esa confirmación no consta en la conversación disponible. Mantener modelo exacto pendiente y no adoptar hipótesis C04/C08 como dato de inventario.
+- El índice recopilado menciona UIM342C para dirección, pero la etiqueta todavía no permite confirmarlo. Mantengo pendiente el modelo exacto; C04/C08 son hipótesis.
 
 ## Lo necesario para esta etapa
 

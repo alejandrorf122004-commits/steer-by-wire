@@ -1,6 +1,6 @@
 # Fuentes propuestas para banco
 
-Registro fotográfico del 15 de diciembre de 2026. Propuesta de Alejandro de usar ambas fuentes unidas; topología todavía sin confirmar. No se ha aprobado ni ensayado su interconexión.
+Registro fotográfico del 15 de diciembre de 2026. Utilizaré provisionalmente estas fuentes en serie, como en mis pruebas anteriores con un motor sin carga.
 
 | Fuente | Etiqueta visible | Potencia nominal calculada |
 |---|---|---|
@@ -17,9 +17,9 @@ Pendientes: confirmar si la intención es serie para obtener 24 V, conseguir doc
 
 Fotos conservadas sin modificar. No hay pruebas eléctricas realizadas.
 
-## Antecedente confirmado por Alejandro
+## Pruebas anteriores
 
-Alejandro confirma que utilizó estas dos fuentes en serie, con un motor por vez y sin carga, y que funcionaron satisfactoriamente en esas pruebas. Es un resultado reportado por el usuario; no se dispone todavía de registros de tensión, corriente, velocidad, aceleración, duración ni temperatura.
+Utilicé estas fuentes en serie con un motor por vez y sin carga. Funcionaron bien, pero no guardé registros de tensión, corriente, velocidad, aceleración, duración ni temperatura.
 
 Este antecedente sustituye la incertidumbre sobre la topología utilizada y la ausencia de uso previo. No demuestra capacidad para ambos motores simultáneos, carga mecánica o frenado exigente. Se adopta como alimentación provisional para planificar la reproducción de condiciones equivalentes. La prueba simultánea queda pendiente, precedida de caracterización de consumo individual y comportamiento de la alimentación.
 
@@ -27,4 +27,4 @@ La conexión reportada es serie: 24 V nominales y límite nominal conjunto de 1,
 
 ## Referencia de consumo aportada posteriormente
 
-Alejandro recuerda un máximo observado de aproximadamente 1 A para el NEMA17 con reductora trabajando en dirección con carga en v1. No hay registro del punto de medida, instrumento, tensión, duración o transitorios; tratar como antecedente, sin equipararlo a corriente de fase ni utilizarlo como máximo garantizado. El consumo del nuevo uso en feedback y del NEMA23 debe medirse por separado antes de la prueba simultánea.
+En las pruebas anteriores observé aproximadamente 1 A como máximo para el NEMA17 con reductora trabajando en dirección con carga en v1. No hay registro del punto de medida, instrumento, tensión, duración o transitorios; tratar como antecedente, sin equipararlo a corriente de fase ni utilizarlo como máximo garantizado. El consumo del nuevo uso en feedback y del NEMA23 debe medirse por separado antes de la prueba simultánea.

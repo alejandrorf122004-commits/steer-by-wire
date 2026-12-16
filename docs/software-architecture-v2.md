@@ -62,5 +62,5 @@ La lista identifica responsabilidades. No define todavía procesos, hilos, lengu
 
 | Fecha | Cambio | Motivo |
 |---|---|---|
-| 2026-12-15 | Se establece implementación de software v2 desde cero, conservando v1 solo como referencia histórica/restauración | Decisión explícita de Alejandro |
+| 2026-12-15 | Se establece implementación de software v2 desde cero, conservando v1 solo como referencia histórica/restauración | Decisión de diseño |
 

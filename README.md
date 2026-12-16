@@ -1,8 +1,8 @@
 # Steer-by-Wire v2
 
-Desarrollo de un sistema de dirección por cable con medición absoluta del volante, actuador de dirección por CAN y estudio de feedback activo.
+En esta segunda versión de mi proyecto desarrollo una dirección por cable con medición absoluta del volante, un actuador de dirección por CAN y feedback activo en estudio.
 
-Estado al 15 de diciembre de 2026: identificación de hardware, definición de arquitectura y preparación del banco. Las pruebas físicas v2 siguen pendientes. El software comienza desde cero.
+Estado al 15 de diciembre de 2026: identificación de hardware, definición de arquitectura y preparación del banco. Las pruebas físicas v2 siguen pendientes. Voy a desarrollar el software desde cero.
 
 ## Comenzar aquí
 
@@ -17,7 +17,7 @@ Estado al 15 de diciembre de 2026: identificación de hardware, definición de a
 | Función | Componente | Estado |
 |---|---|---|
 | Cómputo | Raspberry Pi Zero 2 W | Disponible; inspección del sistema pendiente |
-| Comunicaciones | RS485 CAN HAT Rev2.1, cristal 12 MHz reportado | Disponible; configuración por verificar |
+| Comunicaciones | RS485 CAN HAT Rev2.1, cristal de 12 MHz | Disponible; configuración por verificar |
 | Dirección | UIROBOT UIM5756CM y EG23-G20-D8, 20:1 | Disponible; controlador y firmware por identificar |
 | Feedback experimental | UIROBOT UIM4247CM, controlador UIM342H02P | Disponible; transmisión y viabilidad de feedback por decidir |
 | Reductora de feedback candidata | EG17-G50, 50:1 | Disponible; comparación con transmisión directa pendiente |
@@ -39,4 +39,4 @@ Revisar la Raspberry Pi con la potencia de motores desconectada, documentar serv
 
 ## Historial
 
-La [v1 archivada](archive/v1/README.md) conserva sus resultados y procedimientos originales. Su estado funcional y sus ensayos no se atribuyen a v2. La rama `main` permanece sin modificar durante esta reorganización.
+La [v1 archivada](archive/v1/README.md) conserva sus resultados y procedimientos originales. Su estado funcional y sus ensayos no se atribuyen a v2. 
