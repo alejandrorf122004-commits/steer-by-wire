@@ -1,6 +1,6 @@
 # Arquitectura de software v2
 
-Estado: borrador inicial, sin tecnología ni diseño de despliegue aprobados  
+Estado: borrador inicial, sin tecnología ni diseño de despliegue aprobados
 Inicio: 2026-12-15
 
 ## Decisión de alcance
@@ -63,3 +63,4 @@ La lista identifica responsabilidades. No define todavía procesos, hilos, lengu
 | Fecha | Cambio | Motivo |
 |---|---|---|
 | 2026-12-15 | Se establece implementación de software v2 desde cero, conservando v1 solo como referencia histórica/restauración | Decisión explícita de Alejandro |
+

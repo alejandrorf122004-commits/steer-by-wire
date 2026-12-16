@@ -55,7 +55,7 @@ Orden de desarrollo: caracterizar componentes, definir interfaces y criterios, i
 
 ## Documentación y pendientes
 
-Usar docs/, docs/diagnostics/, docs/manuals/, docs/evidence/, hardware/, tools/, systemd/, tests/ y thesis-latex/ existentes. Reportes para el dashboard solo cuando el usuario los solicite, en docs/reports/dashboard/, con avances, decisiones, pendientes, bloqueos, evidencia y fechas acordadas.
+La documentación activa de v2 está en docs/ y su hardware en hardware/. El código, pruebas, servicios y tesis heredados se conservan en archive/v1/. La estructura de implementación v2 se definirá con su arquitectura. Reportes para el dashboard solo cuando el usuario los solicite, en docs/reports/dashboard/, con avances, decisiones, pendientes, bloqueos, evidencia y fechas acordadas.
 
 | Pendiente | Responsable/aporte | Cuándo hace falta |
 |---|---|---|
@@ -127,3 +127,8 @@ Se reciben planos de motores, fichas originales de reductoras, documentación de
 - AMT llegó al casillero en Doral el 15; llegada física al banco estimada por Alejandro en 3–4 días, sin confirmación de entrega.
 - Antecedente v1 reportado por Alejandro: NEMA17 con reductora, utilizado para dirección bajo carga, consumía como máximo observado aproximadamente 1 A en la condición que recuerda como más exigente. Punto de medida, instrumento, tensión efectiva, perfil, duración y captura no documentados; no atribuir esa cifra a corriente de fase ni a pico instantáneo medido. No es un límite garantizado.
 - La menor carga prevista para feedback podría reducir parte de la demanda, pero consumo depende también de corriente de mantenimiento, perfil de movimiento y trabajo contra la mano. Medir en la configuración nueva. El antecedente no demuestra capacidad de las fuentes para los dos motores simultáneamente ni dimensiona el NEMA23.
+
+
+## Separación del repositorio
+
+La raíz de la rama v2 presenta exclusivamente esta versión. Los activos históricos se trasladan a archive/v1, conservando su estructura interna. El historial Git y main se mantienen.
