@@ -35,15 +35,3 @@ lea rapido y sin perder el hilo tecnico.
 - Usa `docs/hardware-evaluation.md` para decidir si el HAT RS485/CAN vale la pena.
 - Usa `docs/repo-assets.md` para saber que fotos o videos faltan para dejar el
   GitHub listo como portfolio.
-
-## Desarrollo v2
-
-- [Base, alcance y pendientes](v2-base-desarrollo.md)
-- [Arquitectura de software v2, borrador desde cero](software-architecture-v2.md)
-- [Hardware de feedback y cálculos iniciales](diagnostics/v2-feedback-hardware-2026-12-13.md)
-
-- [Evaluación Flipsky Mini FSESC4.20 para feedback](diagnostics/v2-flipsky-mini-fsesc420-evaluacion.md).
-
-- [Presupuesto preliminar hoverboard en Colombia](diagnostics/v2-presupuesto-hoverboard-colombia.md).
-
-- [Plan de trabajo v2: 15–20 diciembre de 2026](plan-semanal-v2-2026-12-14.md). Actualizado tras recibir motores; fechas objetivo y pruebas condicionadas a preparación del banco.
