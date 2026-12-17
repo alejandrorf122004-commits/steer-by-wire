@@ -14,7 +14,7 @@ Actualizada el 17 de diciembre de 2026. Las tareas aparecen en el orden de sus d
 
 | Orden | Actividad | Resultado que permitirá avanzar |
 |---|---|---|
-| 1 | Identificar cada controlador por separado, comenzando con consultas de solo lectura. Registrar modelo, firmware, número de nodo y parámetros relevantes. La identificación por CAN requiere conexión al bus y una secuencia de lectura compatible con el manual. | Referencias y configuración del UIM5756CM y UIM4247CM confirmadas sin emitir órdenes de movimiento. |
+| 1 | **Intento inicial realizado:** consulta ML de solo lectura al UIM5756CM en nodos 5, 13, 10 y barrido 1–127 a 500 kbit/s. No hubo respuestas. Repetir con el UIM4247CM como referencia, con el mismo HAT y cableado, tras apagar el motor antes de cambiar conexiones. | Determinar si responde la cadena Pi/HAT y separar una falla del NEMA23 de una falla de comunicación. Registrar modelo, firmware, nodo y parámetros por lectura. |
 | 2 | Resolver la configuración física y lógica CAN del HAT. Confirmar transceptor, cristal, terminación, parámetros del overlay, velocidad y estado de `can0`. Investigar por qué `ip -details link` muestra 6 MHz mientras el cristal está marcado 12.000 MHz. | Configuración de comunicaciones explicada y prueba de lectura repetible con un nodo a la vez. |
 | 3 | Completar la preparación del banco. Registrar fuente y polaridad, medición de tensión/corriente, sujeción, protección del eje y corte local. Las dos fuentes en serie ya se usaron con un motor a la vez y sin carga; repetir esa condición con instrumentos y guardar resultados. | Montaje inicial documentado y límites de ensayo definidos a partir del manual y la medición. |
 | 4 | Caracterizar por separado el NEMA23 con EG23-G20-D8, inicialmente desacoplado de la caja de dirección. Confirmar lectura de posición/velocidad, respuesta a parada, deshabilitación y pérdida de comunicación, con límites previamente definidos. | Comportamiento básico y estado tras parada conocidos antes de acoplarlo a la dirección. |
@@ -42,3 +42,4 @@ Guardar en `docs/evidence/AAAA-MM-DD-nombre-de-prueba/` el procedimiento, hardwa
 ## Dependencias que no bloquean el inicio
 
 La llegada del AMT es necesaria para validar la medición principal, pero no impide identificar los UIM ni revisar CAN. La selección final del feedback puede esperar a las mediciones del NEMA17. La masa e inercia del volante y la curva torque-velocidad son necesarias para cerrar el dimensionamiento dinámico, pero no para inspeccionar la Pi ni realizar lecturas de identificación.
+
