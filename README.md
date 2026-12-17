@@ -16,12 +16,12 @@ Estado al 15 de diciembre de 2026: identificación de hardware, definición de a
 
 | Función | Componente | Estado |
 |---|---|---|
-| Cómputo | Raspberry Pi Zero 2 W | Disponible; inspección del sistema pendiente |
+| Cómputo | Raspberry Pi Zero 2 W | Disponible; Raspbian 12 inspeccionado, servicios de movimiento v1 deshabilitados |
 | Comunicaciones | RS485 CAN HAT Rev2.1, cristal de 12 MHz | Disponible; configuración por verificar |
 | Dirección | UIROBOT UIM5756CM y EG23-G20-D8, 20:1 | Disponible; controlador y firmware por identificar |
 | Feedback experimental | UIROBOT UIM4247CM, controlador UIM342H02P | Disponible; transmisión y viabilidad de feedback por decidir |
 | Reductora de feedback candidata | EG17-G50, 50:1 | Disponible; comparación con transmisión directa pendiente |
-| Sensor principal | Same Sky AMT212F-V | En casillero; llegada al banco pendiente |
+| Sensor principal | Same Sky AMT212F-V | En casillero de Doral; llegada al banco pendiente de confirmar |
 
 El modo torque firmado del UIM no está confirmado. Los perfiles suave, normal y deportivo son objetivos de desarrollo. No hay validación vehicular de esta versión.
 
@@ -35,8 +35,9 @@ El diseño original del volante es de Laura Daniela, estudiante de Ingeniería M
 
 ## Próxima actividad
 
-Revisar la Raspberry Pi con la potencia de motores desconectada, documentar servicios y configuración, y preparar el entorno nuevo.
+Identificar los controladores y firmware de los motores, manteniendo deshabilitados los servicios de movimiento de v1.
 
 ## Historial
 
 La [v1 archivada](archive/v1/README.md) conserva sus resultados y procedimientos originales. Su estado funcional y sus ensayos no se atribuyen a v2.
+
