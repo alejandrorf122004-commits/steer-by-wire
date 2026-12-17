@@ -9,13 +9,14 @@ Actualizada el 17 de diciembre de 2026. Las tareas aparecen en el orden de sus d
 - Deshabilitación de los servicios de v1 que podían enviar comandos de dirección, acelerador o centrado al arrancar.
 - Revisión de configuración CAN. `can0` está configurada a 500 kbit/s y permitió intercambio CAN con el UIM4247CM. Queda por aclarar el reloj reportado por el controlador MCP2515.
 - Identificación CAN del UIM4247CM como nodo 5 y lectura de estado/posición en ese nodo. Evidencia en `docs/evidence/2026-12-17-uim4247cm-referencia-can/`.
+- Comparación de lectura realizada: el UIM4247CM respondió en el nodo 5 y el UIM5756CM no respondió a las consultas realizadas en ese nodo. La falta de respuesta no confirma por sí sola una avería.
 - Confirmación de que el desarrollo de software de v2 empieza desde cero. El código de v1 no será base de implementación.
 
 ## Pendiente, en orden
 
 | Orden | Actividad | Resultado que permitirá avanzar |
 |---|---|---|
-| 1 | Repetir en el UIM5756CM la consulta `ML` en el nodo 5, con la misma Pi, HAT, cableado y bitrate usados en la referencia del NEMA17. Apagar la fuente antes de cambiar motores. Si responde, consultar estado y posición con `MS[1]` y `MS[0]`, sin ordenar movimiento. | Comparación equivalente para determinar si el controlador del NEMA23 responde en CAN. |
+| 1 | Con la alimentación apagada, verificar en el UIM5756CM el pinout y continuidad de CAN-H/CAN-L, la referencia común, alimentación del módulo de control, terminación del bus y dirección CAN configurada. Repetir consulta de lectura tras cada corrección, manteniendo la Pi/HAT y 500 kbit/s. | Identificar o descartar fallas de conexión/configuración antes de evaluar o reemplazar el controlador. |
 | 2 | Resolver la configuración física y lógica CAN del HAT. Confirmar transceptor, cristal, terminación, parámetros del overlay, velocidad y estado de `can0`. Investigar por qué `ip -details link` muestra 6 MHz mientras el cristal está marcado 12.000 MHz. | Configuración de comunicaciones explicada y prueba de lectura repetible con un nodo a la vez. |
 | 3 | Completar la preparación del banco. Registrar fuente y polaridad, medición de tensión/corriente, sujeción, protección del eje y corte local. Las dos fuentes en serie ya se usaron con un motor a la vez y sin carga; repetir esa condición con instrumentos y guardar resultados. | Montaje inicial documentado y límites de ensayo definidos a partir del manual y la medición. |
 | 4 | Caracterizar por separado el NEMA23 con EG23-G20-D8, inicialmente desacoplado de la caja de dirección. Confirmar lectura de posición/velocidad, respuesta a parada, deshabilitación y pérdida de comunicación, con límites previamente definidos. | Comportamiento básico y estado tras parada conocidos antes de acoplarlo a la dirección. |
@@ -25,7 +26,6 @@ Actualizada el 17 de diciembre de 2026. Las tareas aparecen en el orden de sus d
 | 8 | Implementar desde cero las interfaces y pruebas de software v2. Empezar con pruebas de contratos y simulación de entradas/salidas; luego integrar lecturas reales y habilitación controlada. | Primera versión ejecutable con comportamiento comprobable y registro de eventos. |
 | 9 | Integrar el NEMA23 con la caja de dirección y el sensor principal. Probar con recorrido reducido y carga de banco conocida. | Seguimiento, límites y respuesta ante fallos verificados en banco. |
 | 10 | Solo después de validar por separado dirección y feedback, integrar ambos lazos y probar modos banco/simulador. La instalación en el vehículo queda para una etapa posterior, prevista cuando se recupere acceso al carro. | Pruebas de integración con límites y resultados trazables. |
-
 ## Condiciones de avance
 
 - Mantener deshabilitados los servicios de control de v1 durante la caracterización.
