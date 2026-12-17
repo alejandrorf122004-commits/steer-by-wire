@@ -1,6 +1,6 @@
 # Steer-by-Wire v2
 
-En esta segunda versión se desarrolla una dirección por cable con medición absoluta del volante, un actuador de dirección por CAN y feedback activo en estudio.
+La segunda versión del proyecto desarrolla una dirección por cable con medición absoluta del volante, un actuador por CAN y feedback activo en evaluación.
 
 Estado al 15 de diciembre de 2026: identificación de hardware, definición de arquitectura y preparación del banco. Las pruebas físicas v2 siguen pendientes. El software se desarrollará desde cero.
 

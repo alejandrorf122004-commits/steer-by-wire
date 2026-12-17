@@ -6,7 +6,7 @@ Diseño del volante: Laura Daniela, Ingeniería Mecatrónica; apellidos pendient
 - Usuario identifica la medida como ancho total en la parte más ancha y propone eje centrado.
 - Captura: componente horizontal dX = 253.33 mm; dY = 0.31 mm. Son componentes de la medición entre los puntos seleccionados; no se verificó independientemente el máximo geométrico del ensamble.
 - Semiancho horizontal: 126.665 mm = 0.126665 m. No equivale necesariamente al brazo efectivo de fuerza en el centro de agarre.
-- El STEP se abrió en SolidWorks y se guardó la captura. No implica verificación de referencias, sólidos, materiales o propiedades físicas.
+- La captura muestra el STEP abierto en SolidWorks. Esto no verifica las referencias, los sólidos, los materiales ni las propiedades físicas.
 - Pendiente: altura total, centro de rotación preciso y radio efectivo hasta zona central de cada agarre.
 - No hay medición física ni masa/inercia verificadas todavía.
 

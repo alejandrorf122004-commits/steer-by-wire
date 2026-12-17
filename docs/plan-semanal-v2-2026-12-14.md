@@ -8,11 +8,11 @@ Están disponibles ambos motores, las reductoras, la caja de dirección, la Pi y
 
 ## Objetivo semanal
 
-Iniciar la arquitectura de software v2 desde cero, inventariar la plataforma física y dejar preparado un banco reproducible. La comunicación y lectura de cada motor, y los primeros movimientos limitados, quedan como objetivos condicionales de la semana si se conocen las referencias y se cumplen las condiciones de ensayo. Mantener explicación de teoría y arquitectura junto a cada práctica.
+Definir la arquitectura de software v2 desde cero, completar el inventario físico y preparar un banco reproducible. La comunicación y lectura de cada motor, y los primeros movimientos limitados, quedan como objetivos condicionales de la semana si se conocen las referencias y se cumplen las condiciones de ensayo. Mantener explicación de teoría y arquitectura junto a cada práctica.
 
 | Fecha objetivo | Trabajo | Resultado verificable |
 |---|---|---|
-| Martes 15 | Iniciar especificación de arquitectura v2 desde cero; inventario físico con fotos e identificación de motor nuevo, driver, reductoras, caja de dirección, Pi/HAT y fuentes | Documento de arquitectura en borrador y ficha de componentes/conexiones con referencias legibles |
+| Martes 15 | Definir la arquitectura inicial de v2 e inventariar físicamente con fotos e identificación de motor nuevo, driver, reductoras, caja de dirección, Pi/HAT y fuentes | Documento de arquitectura en borrador y ficha de componentes/conexiones con referencias legibles |
 | Miércoles 16 | Encender solo Pi con potencia de motores desconectada; inspeccionar servicios y autoarranque para impedir interferencia de v1; respaldar configuración v1 solo como referencia/restauración; acordar límites del software nuevo | Inventario de instalación y respaldo recuperable, sin código v1 seleccionado para portado; límites y responsabilidades v2 documentados |
 | Jueves 17 | Con energización controlada: identificación y parámetros de un motor a la vez, sin órdenes de movimiento; comparar manual con firmware; comprobar lecturas del NEMA17 | Nodo, firmware, unidades, corriente, micropasos, rampas, límites y registro de encoder |
 | Viernes 18 | Ensayo de movimientos pequeños de cada motor por separado y paradas ST/MO; dirección inicialmente desacoplada de caja cuando sea viable | Datos con marcas de tiempo, signos y conversiones confirmados; parámetros y video de cada prueba |
