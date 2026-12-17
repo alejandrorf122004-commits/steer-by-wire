@@ -8,7 +8,7 @@ Fecha: 17 de diciembre de 2026. Tipo: consultas de lectura, sin orden de movimie
 - HAT RS485 CAN Rev2.1 y `can0` configurada durante el ensayo a 500 kbit/s.
 - Motor de feedback UIROBOT UIM4247CM con controlador identificado en su etiqueta como UIM342H02P, variante CM. Conjunto conectado según el montaje de banco del momento. No se ordenó movimiento.
 - Las pruebas anteriores confirmaron que los servicios de movimiento heredados de v1 estaban deshabilitados.
-- Se consultó primero el nodo 13, tomado del código de v1 como referencia histórica. No se recibió respuesta. La consulta al nodo 5 sí recibió respuesta. El ID 5 se usa como nodo de comunicación observado para este controlador, no como ID universal.
+- El controlador respondió a las consultas en el nodo CAN 5. Este ID queda registrado como el nodo de este motor.
 
 ## Identificación
 
