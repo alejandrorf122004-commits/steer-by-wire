@@ -2,7 +2,7 @@
 
 La segunda versión del proyecto desarrolla una dirección por cable con medición absoluta del volante, un actuador por CAN y feedback activo en evaluación.
 
-Estado al 15 de diciembre de 2026: identificación de hardware, definición de arquitectura y preparación del banco. Las pruebas físicas v2 siguen pendientes. El software se desarrollará desde cero.
+Estado al 17 de diciembre de 2026: hardware identificado y revisión inicial de la Pi completada. La caracterización física de v2 sigue pendiente. El software se desarrollará desde cero.
 
 ## Comenzar aquí
 
@@ -16,12 +16,12 @@ Estado al 15 de diciembre de 2026: identificación de hardware, definición de a
 
 | Función | Componente | Estado |
 |---|---|---|
-| Cómputo | Raspberry Pi Zero 2 W | Disponible; Raspbian 12 inspeccionado, servicios de movimiento v1 deshabilitados |
-| Comunicaciones | RS485 CAN HAT Rev2.1, cristal de 12 MHz | Disponible; configuración por verificar |
+| Cómputo | Raspberry Pi Zero 2 W | Raspbian 12; servicios de movimiento v1 deshabilitados |
+| Comunicaciones | RS485 CAN HAT Rev2.1, cristal marcado 12 MHz | CAN a 500 kbit/s; reloj MCP2515 por aclarar |
 | Dirección | UIROBOT UIM5756CM y EG23-G20-D8, 20:1 | Disponible; controlador y firmware por identificar |
 | Feedback experimental | UIROBOT UIM4247CM, controlador UIM342H02P | Disponible; transmisión y viabilidad de feedback por decidir |
 | Reductora de feedback candidata | EG17-G50, 50:1 | Disponible; comparación con transmisión directa pendiente |
-| Sensor principal | Same Sky AMT212F-V | En casillero de Doral; llegada al banco pendiente de confirmar |
+| Sensor principal | Same Sky AMT212F-V | En camino desde el casillero; recepción y prueba pendientes |
 
 El modo torque firmado del UIM no está confirmado. Los perfiles suave, normal y deportivo son objetivos de desarrollo. No hay validación vehicular de esta versión.
 
@@ -39,5 +39,5 @@ Identificar los controladores y firmware de los motores, manteniendo deshabilita
 
 ## Historial
 
-La [v1 archivada](archive/v1/README.md) conserva sus resultados y procedimientos originales. Su estado funcional y sus ensayos no se atribuyen a v2.
+La [v1 archivada](archive/v1/README.md) conserva sus resultados y procedimientos originales. Se consulta como antecedente para riesgos y comparación. La implementación de software v2 se diseña y construye desde cero.
 

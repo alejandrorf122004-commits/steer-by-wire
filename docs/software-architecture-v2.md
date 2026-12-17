@@ -5,7 +5,7 @@ Inicio: 2026-12-15
 
 ## Decisión de alcance
 
-La implementación de software v2 empieza desde cero. El código v1 no se portará ni servirá de plantilla. La v1 se conserva como registro histórico para consultar comportamiento observado, configuración y lecciones. La inspección de la Raspberry Pi existente busca prevenir arranques accidentales y permitir restauración, no seleccionar módulos para reutilizarlos.
+La implementación de software v2 empieza desde cero. El código v1 no se portará ni servirá de plantilla. La v1 se conserva como registro histórico para consultar comportamiento observado, configuración y lecciones. La inspección de la Raspberry Pi permitió documentar el sistema y prevenir arranques automáticos de motores. Tres servicios de movimiento de v1 quedaron deshabilitados el 17 de diciembre. El código de v1 se conserva como antecedente histórico y no forma parte de la implementación v2.
 
 ## Propósito
 
@@ -15,11 +15,11 @@ Desarrollar en banco un sistema de dirección por cable que mida el volante, con
 
 | Elemento | Estado conocido | Por definir |
 |---|---|---|
-| Raspberry Pi Zero 2 W | Se conserva | Sistema operativo, interfaces físicas disponibles y papel dentro de límites de seguridad |
-| HAT CAN MCP2515 | Se conserva | Revisión exacta, oscilador, bitrate, terminación y compatibilidad con nodos |
-| Actuador de dirección NEMA 23 | Disponible | Modelo, driver, reductora, fuente, protocolo y límites |
+| Raspberry Pi Zero 2 W | Raspbian 12, acceso SSH verificado; servicios de movimiento de v1 deshabilitados | Interfaces físicas disponibles y papel dentro de límites de seguridad |
+| HAT RS485 CAN Rev2.1 con MCP2515 | Cristal marcado 12 MHz; `can0` observado a 500 kbit/s | Identificar transceptor, revisar terminación y aclarar reloj informado por el controlador |
+| Actuador de dirección | UIROBOT UIM5756CM con EG23-G20-D8 20:1 | Identificar controlador/firmware y verificar límites por lectura |
 | Motor de feedback UIM4247CM NEMA 17 | Disponible | Firmware/configuración observada, reductora instalada y capacidad de feedback que se pueda demostrar |
-| Sensor de volante AMT212F-V | En camino según último estado | Llegada, montaje, interfaz RS-485 y tasa de lectura verificada |
+| Sensor de volante AMT212F-V | En tránsito desde casillero de Doral | Recepción, montaje, interfaz RS-485 y tasa de lectura verificada |
 | Encoder del motor | Integrado en UIM | Lectura independiente accesible y relación temporal con la medida del volante |
 | Parada/inhibición | Aún no caracterizada | Medio físico, comportamiento sin alimentación y mecanismo independiente de software |
 

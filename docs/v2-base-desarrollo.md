@@ -14,8 +14,8 @@ Hasta aproximadamente febrero de 2027 el trabajo se realizará en banco, por dis
 
 | Función | Equipo | Pendiente |
 |---|---|---|
-| Cómputo | Raspberry Pi Zero 2 W | Revisar sistema, acceso y servicios |
-| Comunicaciones | RS485 CAN HAT Rev2.1, cristal marcado 12.000 MHz | Identificar transceptor y verificar configuración |
+| Cómputo | Raspberry Pi Zero 2 W | Raspbian 12; servicios de movimiento de v1 deshabilitados |
+| Comunicaciones | RS485 CAN HAT Rev2.1, cristal marcado 12.000 MHz | `can0` a 500 kbit/s; identificar transceptor y aclarar reloj MCP2515 |
 | Dirección | UIM5756CM con EG23-G20-D8, 20:1 | Identificar controlador y firmware; medir respuesta |
 | Feedback experimental | UIM4247CM con UIM342H02P | Comparar transmisión directa y EG17-G50, 50:1 |
 | Medición principal | Same Sky AMT212F-V | Llegó al casillero en Doral; llegada al banco estimada en 3–4 días |
@@ -49,7 +49,7 @@ Para cada decisión se registrarán el requisito, las alternativas, el cálculo 
 
 ## Próximo paso
 
-La actividad reprogramada para el viernes 18 es revisar la Raspberry Pi con la potencia de los motores desconectada. Luego se identificarán los controladores y se prepararán ensayos limitados. La [hoja de ruta](plan-semanal-v2-2026-12-14.md) contiene la secuencia propuesta.
+La inspección inicial de la Raspberry Pi se completó el 17 de diciembre. La siguiente actividad es identificar cada controlador mediante lecturas de solo consulta y resolver la configuración CAN. Luego se preparará el banco y se definirán criterios antes de habilitar movimiento. La [hoja de ruta](plan-semanal-v2-2026-12-14.md) contiene la secuencia actualizada.
 
 ## Documentación
 
