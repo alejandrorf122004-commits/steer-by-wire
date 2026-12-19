@@ -1,3 +1,5 @@
 # Conservar los originales CAD sin conversion de finales de linea.
 *.step -text -diff
 *.STEP -text -diff
+# Conservar documentos PDF binarios sin normalizar finales de línea.
+*.pdf -text -diff

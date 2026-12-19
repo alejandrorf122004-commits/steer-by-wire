@@ -11,3 +11,5 @@ output/stl/*.stl
 ~$*
 PerformanceLog.txt
 *.workspace
+# Modelos de proveedor conservados localmente cuando no hay permiso claro de redistribución.
+/hardware/cad/local-originals/
