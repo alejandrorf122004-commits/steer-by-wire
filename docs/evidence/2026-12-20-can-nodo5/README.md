@@ -39,3 +39,9 @@ El reloj monotónico de la Pi mide el retraso de inicio del proceso, que incluye
 Se adopta 100 Hz como referencia provisional de lectura en reposo. Antes de fijar la frecuencia del control se repetirá la medición con movimiento y después con tráfico de los demás dispositivos. El plazo de 10 ms corresponde al periodo elegido para este ensayo. La tolerancia del sistema ante datos atrasados sigue pendiente.
 
 Registro original en la Pi, hz100.csv. SHA-256 `c7e6f21d97696cc4403fd9a73909c2e005536d17a93da97d2cafbbc2c2a1b2d2`.
+
+## Preparación del ensayo en movimiento
+
+Se suspendió el arranque antes de habilitar la etapa de potencia. Tras configurar PR y luego SP, DV[3] confirmó +160.000 cuentas y DV[2] confirmó 4.800 cuentas/s. Sin embargo, DV[0] devolvió 0 y MS[0] indicó modo 0 (JOG). El manual UIM342 V6.05 describe la selección de PTP con PR y asigna 1 a PTP. Falta determinar cuándo se actualiza el modo en esta variante con MO=0.
+
+En el primer intento, el lector recibió el acuse de ST mientras esperaba el de MO. Se confirmó por consulta separada MO=0. Última posición 120.170, velocidad cero. No se envió BG. Las consignas quedaron preparadas y deben revisarse antes de arrancar. No hay muestras dinámicas de este intento.
