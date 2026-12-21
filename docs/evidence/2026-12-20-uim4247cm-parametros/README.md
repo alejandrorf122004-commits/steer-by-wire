@@ -34,3 +34,9 @@ Se pudo girar a mano el acople de unos 20 mm de diámetro con moderada facilidad
 ```
 
 MO indicó 0 a ambos lados de la consulta. MS[1] pasó de −39 816 a −47 220 cuentas entre series. La diferencia de −7404 cuentas equivale en teoría a −16,66° en la salida. Sin referencia externa ni captura durante el giro, queda pendiente confirmar la escala y el sentido. Se conserva la reductora para la siguiente comparación.
+
+## Referencia visual del acople tras reconectar la alimentación
+
+Se tomó como cero provisional la posición marcada del acople respecto de la carcasa, pendiente de confirmar la alineación visual. En la [captura inicial](marca-inicial.txt) se recibieron 11 respuestas a 11 consultas. MO indicó 0 al inicio y al final, IC[0] indicó 0 y QE[4] indicó 3200. Las cinco lecturas MS[1] coincidieron en −47 220 cuentas y velocidad cero. MS[0] indicó −7404 cuentas relativas. No se modificó el origen del controlador.
+
+La coincidencia con la última lectura anterior al encendido no demuestra que se registren giros sin alimentación. La siguiente comprobación separará ese caso del seguimiento con la electrónica alimentada.
