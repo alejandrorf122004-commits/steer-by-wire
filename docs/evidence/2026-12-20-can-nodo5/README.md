@@ -59,3 +59,18 @@ Cinco consultas consecutivas del regreso (índices 2709 a 2713) excedieron 10 ms
 No se cumplió el criterio de responder siempre dentro de 10 ms. Para aislar el efecto del registro conviene repetir con muestras en memoria, escribir al finalizar y medir los intervalos entre respuestas. Queda pendiente definir la reacción ante datos vencidos antes del control activo.
 
 Archivo en la Pi run100.csv, SHA-256 `e8970b7729a1b122d832cff784701aef4a09e3c000423a676db504cc879859b2`.
+
+## Repetición con registro en RAM
+
+Se mantuvieron los dos tramos de ±160.000 cuentas a 4.800 cuentas/s y el periodo de 10 ms. Las muestras se acumularon en memoria y se escribió el CSV después de deshabilitar el controlador. El nodo pasó de 120.177 a 280.177 cuentas y volvió a 120.176. Se confirmó MO=0 y velocidad cero. La interfaz no registró errores ni descartes.
+
+| Registro | Consultas tardías | Mediana (ms) | P99 (ms) | Máximo total (ms) | Mayor intervalo entre respuestas (ms) |
+|---|---:|---:|---:|---:|---:|
+| CSV durante el giro | 5 de 6.868 | 0,990 | 1,058 | 49,946 | 58,755 |
+| RAM | 0 de 6.868 | 0,975 | 1,169 | 8,222 | 17,254 |
+
+El plazo se mide desde el instante programado hasta recibir la respuesta. El intervalo se calcula entre recepciones sucesivas dentro de cada tramo. Con RAM, el retraso máximo de inicio fue de 7,192 ms y la ida y vuelta alcanzó 2,635 ms. Cada consulta cumplió su plazo, aunque en un intervalo transcurrieron 17,254 ms sin una lectura nueva.
+
+Un ciclo por método no permite atribuir la pausa anterior a la escritura. Conviene alternar ambos métodos en varios ciclos y evaluar la antigüedad admisible de la posición antes de usarla para control.
+
+Archivo en la Pi ram100.csv, SHA-256 `7b9334c3be83ca548ccd47683e0a68ae7441a1aeb2d0effcbf72498597d9e2fb`.
