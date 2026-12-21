@@ -91,3 +91,22 @@ Cada ciclo incluyó una vuelta de ida y otra de regreso a 4.800 cuentas/s con el
 Los seis registros terminaron en 120.176 cuentas con velocidad cero. Al recuperar los archivos de la carpeta alternado en la Pi, can0 estaba inactiva. No se recuperó el acuse final de deshabilitación.
 
 Las 41.214 muestras cumplieron el plazo individual. La pausa anterior no se reprodujo, por lo que no se puede atribuir al CSV. Se propone conservar 100 Hz para lectura en banco y usar una cola acotada en RAM con escritura independiente para evitar que el registro bloquee la adquisición. Antes del control activo habrá que validar la antigüedad máxima tolerable, la reacción ante datos vencidos y el comportamiento con el resto del sistema conectado.
+
+## Segunda serie alternada, 21 de diciembre de 2026
+
+Dos intentos se interrumpieron antes de la serie completa. En el primero, DV[0] todavía indicaba 0 al consultar inmediatamente después de BG. Se dejó una espera de 5 ms antes de verificar el modo. En el segundo, con CSV, la consulta 1825 comenzó 1.001,417 ms tarde y la respuesta tardó 0,975 ms. Entre las dos lecturas la posición avanzó 4.855 cuentas. El programa paró al recuperar la ejecución. El umbral de 50 ms no garantiza una parada en ese tiempo si el lector se bloquea.
+
+Se añadió un segundo proceso en la misma Pi para solicitar parada y deshabilitación ante ausencia de respuestas durante el giro. Comparte sistema operativo y bus con el lector. Su actuación ante fallos queda por validar. La serie comenzó desde la nueva posición de 210.194 cuentas, con una vuelta de ida y otra de regreso a 4.800 cuentas/s por ciclo y consultas a 100 Hz.
+
+| Ciclo | Registro | Muestras | Tardías | Máximo total (ms) | Mayor intervalo (ms) |
+|---|---|---:|---:|---:|---:|
+|1|CSV|6868|0|7,052|11,673|
+|2|RAM|6868|0|7,802|16,833|
+|3|CSV|6868|0|7,021|10,469|
+|4|RAM|6868|0|6,898|10,642|
+|5|CSV|6868|0|7,028|10,204|
+|6|RAM|6868|0|7,025|11,095|
+
+Los seis retornos fueron de 210.194 cuentas. Al deshabilitar se confirmó MO=0, velocidad cero y 210.195 cuentas. Registros en la Pi bajo serie2.jsXpGe/serie_final y serie2.jsXpGe/repeticion para el intento parcial.
+
+Se mantienen 100 Hz como objetivo de adquisición en banco. La serie completa no demuestra una ventaja de RAM ni identifica la causa de la pausa. Se propone separar el registro del lector mediante una cola acotada, marcar muestras con reloj monotónico y comprobar en simulación la detección de datos vencidos y la inhibición de nuevas órdenes antes del feedback activo.
