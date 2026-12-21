@@ -40,3 +40,13 @@ MO indicó 0 a ambos lados de la consulta. MS[1] pasó de −39 816 a −47 220 
 Se tomó como cero provisional la posición marcada del acople respecto de la carcasa, pendiente de confirmar la alineación visual. En la [captura inicial](marca-inicial.txt) se recibieron 11 respuestas a 11 consultas. MO indicó 0 al inicio y al final, IC[0] indicó 0 y QE[4] indicó 3200. Las cinco lecturas MS[1] coincidieron en −47 220 cuentas y velocidad cero. MS[0] indicó −7404 cuentas relativas. No se modificó el origen del controlador.
 
 La coincidencia con la última lectura anterior al encendido no demuestra que se registren giros sin alimentación. La siguiente comprobación separará ese caso del seguimiento con la electrónica alimentada.
+
+## Lectura después del giro manual sin alimentación
+
+Con todo desconectado se giró manualmente el acople hacia la derecha mirando desde el extremo del eje. Luego se reconectaron alimentación y CAN. La lectura se tomó sin moverlo, con las manos retiradas.
+
+[Captura de tramas](giro-manual-con-alimentacion.txt). El controlador volvió a contestar en el nodo 5. MO indicó 0 antes y después. Cuatro lecturas MS[1] consecutivas indicaron velocidad 0 y posición absoluta −39 816. MS[0] indicó posición relativa −7404.
+
+La lectura absoluta previa, con marcas alineadas antes de desconectar, era −47 220. El cambio observado es +7404 cuentas. Usando 3200 cuentas por vuelta del motor y la reductora 50:1, eso equivale teóricamente a +16,66° en la salida. Un giro de 90° requeriría aproximadamente 40 000 cuentas.
+
+La lectura demuestra que el controlador reporta una diferencia de posición tras la manipulación sin alimentación. No valida todavía que el acople se haya desplazado exactamente 90°. El ángulo se estimó visualmente y no se verificó contra las marcas con instrumento. También quedan por confirmar experimentalmente la escala y el signo en la salida de la reductora. No se modifica el cero configurado del controlador.
