@@ -10,7 +10,7 @@
 
 Evaluar la repetibilidad de posición reportada por el controlador en tres ciclos de una vuelta de salida en cada sentido. La velocidad se triplicó respecto a la prueba anterior, de 1.600 a **4.800 cuentas/s**.
 
-Con la configuración declarada de 3.200 cuentas por vuelta del motor y reductora 50:1, cada vuelta de salida corresponde a 160.000 cuentas. La velocidad ordenada equivale nominalmente a 90 rpm en el motor o 1,8 rpm en la salida. Se mantuvo aceleración y desaceleración de 1.000 cuentas/s².
+Con la configuración declarada de 3.200 cuentas por vuelta del motor y reductora 50:1, cada vuelta de salida corresponde a 160.000 cuentas. La velocidad ordenada equivale nominalmente a 90 rpm en el motor o 1,8 rpm en la salida. Se mantuvo aceleración y desaceleración de 1.000 en AC y DC. La [verificación posterior](2026-12-21-eg17-g50.md) indica rampas de 1.000 ms con IC[4]=1.
 
 Antes de mover, se verificó que el driver estuviera deshabilitado, la corriente de trabajo en 1,6 A y el límite de velocidad LM[0] en 160.000 cuentas/s. El perfil se mantuvo bajo ese límite. El controlador confirmó los ajustes y cada orden de movimiento.
 
