@@ -19,3 +19,18 @@ Antes de habilitar la potencia se debe aclarar la diferencia entre el ajuste de 
 ## Próximo ensayo
 
 Confirmar si está instalada la EG17-G50. Evitar forzar su salida. Con eje directo, referencia angular externa y potencia inhibida, contrastar 90° con 800 cuentas en magnitud y verificar el retorno al origen. Registrar desviación y repetibilidad. Si cambia MO o se pierde comunicación, suspender el ensayo.
+
+## Primera observación con la EG17-G50 instalada
+
+Se pudo girar a mano el acople de unos 20 mm de diámetro con moderada facilidad. El esfuerzo se valoró de forma cualitativa. Tras la manipulación se consultó el nodo 5 sin ordenar movimiento.
+
+```text
+(1797811692.343337) can0 04280095#
+(1797811692.343600) can0 05080015#00
+(1797811692.554384) can0 04280091#01
+(1797811692.554757) can0 05080011#010000008C47FFFF
+(1797811692.765244) can0 04280095#
+(1797811692.765563) can0 05080015#00
+```
+
+MO indicó 0 a ambos lados de la consulta. MS[1] pasó de −39 816 a −47 220 cuentas entre series. La diferencia de −7404 cuentas equivale en teoría a −16,66° en la salida. Sin referencia externa ni captura durante el giro, queda pendiente confirmar la escala y el sentido. Se conserva la reductora para la siguiente comparación.
