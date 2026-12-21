@@ -1,0 +1,21 @@
+# NEMA 17 · Parámetros de banco del 20 de diciembre de 2026
+
+Se consultó el UIM4247CM en el nodo 5 a 500 kbit/s con la Pi Zero 2 W. Se activó can0 temporalmente. Los cinco servicios de v1 revisados estaban inactivos. Se limitaron las consultas a lectura, sin habilitar el motor ni escribir parámetros. No se midieron tensión, corriente ni desplazamiento físico.
+
+[Captura de las tres series](can.txt) · 19 solicitudes y 19 respuestas, sin errores ni descartes. La identificación ML coincide con la [referencia anterior](../2026-12-17-uim4247cm-referencia-can/README.md). Las tres consultas MO devolvieron 0.
+
+| Registro | Lectura |
+|---|---|
+| IC[0,1,6,7] | Arranque automático desactivado, positivo antihorario, lazo cerrado configurado y límite por software desactivado |
+| MT[0,1,2,3] | 16 micropasos, 2,0 A de trabajo configurados, reposo al 50 %, retardo de 10 ms para habilitación automática |
+| QE[0,1,4] | 4096 líneas/vuelta, umbral de error de 160 pulsos, 3200 cuentas escaladas/vuelta del motor |
+| MS[0] | Posición relativa 0 |
+| MS[1] | Velocidad 0 y posición −39 816 en tres muestras |
+
+Interpretación según el [manual V6.05](../../manuals/UIM342_V6.05.pdf), §§3.5, 6.2, 6.7, 6.9, 6.10 y 6.25. La escala coincide con 200 × 16. Si MS[1] sigue el eje con MO apagado, el cambio angular esperado es Δcuentas × 0,1125° en el motor. Con reducción ideal 50:1 se divide entre 50. Falta comprobar seguimiento, signo, holgura y cero físico.
+
+Antes de habilitar la potencia se debe aclarar la diferencia entre el ajuste de 2,0 A y los 1,7 A de placa y verificar cómo se especifican ambas corrientes. El ajuste no demuestra control de par bidireccional.
+
+## Próximo ensayo
+
+Confirmar si está instalada la EG17-G50. Evitar forzar su salida. Con eje directo, referencia angular externa y potencia inhibida, contrastar 90° con 800 cuentas en magnitud y verificar el retorno al origen. Registrar desviación y repetibilidad. Si cambia MO o se pierde comunicación, suspender el ensayo.
