@@ -74,3 +74,20 @@ El plazo se mide desde el instante programado hasta recibir la respuesta. El int
 Un ciclo por método no permite atribuir la pausa anterior a la escritura. Conviene alternar ambos métodos en varios ciclos y evaluar la antigüedad admisible de la posición antes de usarla para control.
 
 Archivo en la Pi ram100.csv, SHA-256 `7b9334c3be83ca548ccd47683e0a68ae7441a1aeb2d0effcbf72498597d9e2fb`.
+
+## Seis ciclos alternados a 100 Hz
+
+Cada ciclo incluyó una vuelta de ida y otra de regreso a 4.800 cuentas/s con el nodo 5 sin carga. Se alternó la escritura de filas CSV durante el movimiento con la acumulación en RAM y escritura al final de cada ciclo. El sistema operativo puede diferir la escritura física del archivo.
+
+| Ciclo | Método | Muestras | Fuera de 10 ms | Máximo total (ms) | Mayor intervalo entre respuestas del mismo tramo (ms) |
+|---:|---|---:|---:|---:|---:|
+|1|CSV|6869|0|5,430|14,418|
+|2|RAM|6869|0|8,008|17,005|
+|3|CSV|6869|0|5,298|14,300|
+|4|RAM|6869|0|1,902|10,554|
+|5|CSV|6869|0|2,004|10,532|
+|6|RAM|6869|0|6,077|15,085|
+
+Los seis registros terminaron en 120.176 cuentas con velocidad cero. Al recuperar los archivos de la carpeta alternado en la Pi, can0 estaba inactiva. No se recuperó el acuse final de deshabilitación.
+
+Las 41.214 muestras cumplieron el plazo individual. La pausa anterior no se reprodujo, por lo que no se puede atribuir al CSV. Se propone conservar 100 Hz para lectura en banco y usar una cola acotada en RAM con escritura independiente para evitar que el registro bloquee la adquisición. Antes del control activo habrá que validar la antigüedad máxima tolerable, la reacción ante datos vencidos y el comportamiento con el resto del sistema conectado.
