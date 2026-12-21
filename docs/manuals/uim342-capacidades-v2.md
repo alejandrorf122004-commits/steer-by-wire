@@ -100,3 +100,11 @@ Se encontró [experiencia de gateway CAN para UIM342](https://ryan.govost.es/blo
 Consultas incluyeron referencia exacta y familia con disassembly, teardown, separate, winding, encoder connector, pinout, términos en español/chino y búsquedas en foros Arduino/SimpleFOC. No se identificó evidencia positiva específica en los resultados revisados.
 
 Siguiente paso documental: consultar al fabricante sobre separabilidad de la placa sin afectar encoder, existencia de terminales A+/A-/B+/B-, interfaz/pinout/alimentación del encoder y parámetros eléctricos de fases. No se envió mensaje alguno. Hasta obtener respuesta o inspección no invasiva del equipo, no seleccionar ni comprar driver de reemplazo sobre esta hipótesis.
+
+## Recirculación y frenado del UIM4247CM
+
+Las páginas 7 y 8 del [manual](UIM342_V6.05.pdf) muestran conexiones externas. Freewheel describe el estado del eje al apagar la etapa de potencia. No se identificó un esquema interno que permita confirmar diodos específicos en el UIM342H02P. [UIROBOT](https://www.uirobot.com/products/show-10.html) declara protección de sobretensión, sin especificar en la ficha la energía de frenado admisible.
+
+Un diodo común en antiparalelo con la alimentación queda bloqueado cuando sube la tensión positiva. Uno en serie puede impedir el retorno hacia la fuente y dejar la energía del lado del controlador. Los diodos de protección contra polarización inversa de fuentes en serie cumplen otra función. No se confirmó que los adaptadores admitan conexión en serie. No se modifica el banco. Falta confirmar con el fabricante la tensión transitoria admisible y el método de gestión de energía recomendado.
+
+Referencias de diseño: [TDK-Lambda, diodos externos](https://blog.uk.tdk-lambda.com/uk/2014/07/18/when-should-external-diodes-be-used-with-a-power-supply/) y [Texas Instruments, energía regenerada y capacitancia](https://www.ti.com/content/dam/videos/external-videos/en-us/8/3816841626001/6265440667001.mp4/subassets/motor_drivers_voltage_margin_and_bulk_capacitance_precision_labs_1.pdf#page=11).
