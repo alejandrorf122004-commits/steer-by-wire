@@ -23,3 +23,19 @@ El barrido duró unos cinco segundos por frecuencia. Las 12.800 consultas recibi
 En un minuto se recibieron las 12.000 respuestas a una frecuencia efectiva de 199,79 Hz. La mediana fue de 0,874 ms, el P95 de 0,914 ms y el máximo de 13,057 ms. Se incumplieron 18 plazos de 5 ms (0,15 %). Los contadores de la interfaz registraron 24.800 envíos y 24.800 recepciones entre ambas pruebas, sin errores ni descartes.
 
 Se propone evaluar 100 Hz en una prueba prolongada y registrar por separado el retraso de inicio y el tiempo de respuesta. Queda pendiente definir la antigüedad admisible de cada lectura. Las mediciones corresponden a un solo nodo en reposo y no garantizan tiempos de control bajo carga.
+
+## Validación a 100 Hz durante cinco minutos
+
+Con un calendario fijo de 10 ms y el nodo 5 en reposo se recibieron 30.000 respuestas válidas, todas dentro del periodo previsto. Los contadores de CAN aumentaron en 30.000 tramas por sentido sin errores ni descartes.
+
+| Tiempo en ms | Mediana | P95 | P99 | Máximo |
+|---|---:|---:|---:|---:|
+| Desde el instante previsto hasta iniciar el envío | 0,0920 | 0,1085 | 0,1221 | 3,1508 |
+| Desde el envío hasta recibir la respuesta | 0,8835 | 0,9765 | 1,0304 | 6,0750 |
+| Total por consulta | 0,9763 | 1,0848 | 1,1481 | 6,1785 |
+
+El reloj monotónico de la Pi mide el retraso de inicio del proceso, que incluye Python y la planificación de Linux. La segunda medición también incluye tiempo del sistema operativo. El total se calculó por muestra. La menor holgura observada fue de 3,82 ms.
+
+Se adopta 100 Hz como referencia provisional de lectura en reposo. Antes de fijar la frecuencia del control se repetirá la medición con movimiento y después con tráfico de los demás dispositivos. El plazo de 10 ms corresponde al periodo elegido para este ensayo. La tolerancia del sistema ante datos atrasados sigue pendiente.
+
+Registro original en la Pi, hz100.csv. SHA-256 `c7e6f21d97696cc4403fd9a73909c2e005536d17a93da97d2cafbbc2c2a1b2d2`.
