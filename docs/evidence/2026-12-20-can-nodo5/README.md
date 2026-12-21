@@ -45,3 +45,17 @@ Registro original en la Pi, hz100.csv. SHA-256 `c7e6f21d97696cc4403fd9a73909c2e0
 Se suspendió el arranque antes de habilitar la etapa de potencia. Tras configurar PR y luego SP, DV[3] confirmó +160.000 cuentas y DV[2] confirmó 4.800 cuentas/s. Sin embargo, DV[0] devolvió 0 y MS[0] indicó modo 0 (JOG). El manual UIM342 V6.05 describe la selección de PTP con PR y asigna 1 a PTP. Falta determinar cuándo se actualiza el modo en esta variante con MO=0.
 
 En el primer intento, el lector recibió el acuse de ST mientras esperaba el de MO. Se confirmó por consulta separada MO=0. Última posición 120.170, velocidad cero. No se envió BG. Las consignas quedaron preparadas y deben revisarse antes de arrancar. No hay muestras dinámicas de este intento.
+
+## Ensayo dinámico a 100 Hz
+
+DV[0] permaneció en 0 al habilitar y cargar PR y SP. En una prueba corta de 320 cuentas a 320 cuentas/s, interrumpida con ST, DV[0] y MS[0] indicaron PTP al consultar después de BG. Se comprobó PTP tras BG también en ambos tramos del ensayo. La lectura previa al inicio resultó insuficiente para identificar el modo que se ejecutaría.
+
+Se ordenaron +160.000 y −160.000 cuentas a 4.800 cuentas/s sin carga, con calendario fijo de 10 ms por tramo. La posición pasó de 120.177 a 280.178 y regresó a 120.178. Tras confirmar MO=0 se leyeron 120.177 cuentas y velocidad cero.
+
+De 6.868 consultas respondidas, 6.866 indicaron velocidad distinta de cero. El tiempo total mediano fue 0,9902 ms, P99 de 1,0581 ms y máximo de 49,9456 ms. El máximo de ida y vuelta fue 2,2839 ms. La interfaz no registró errores ni descartes.
+
+Cinco consultas consecutivas del regreso (índices 2709 a 2713) excedieron 10 ms. La primera empezó 48,9765 ms tarde y recibió respuesta en 0,9691 ms. Las siguientes recuperaron el calendario en ráfaga. El registro localiza la demora antes del envío, sin identificar su causa.
+
+No se cumplió el criterio de responder siempre dentro de 10 ms. Para aislar el efecto del registro conviene repetir con muestras en memoria, escribir al finalizar y medir los intervalos entre respuestas. Queda pendiente definir la reacción ante datos vencidos antes del control activo.
+
+Archivo en la Pi run100.csv, SHA-256 `e8970b7729a1b122d832cff784701aef4a09e3c000423a676db504cc879859b2`.
