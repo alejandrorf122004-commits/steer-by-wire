@@ -50,3 +50,9 @@ Con todo desconectado se giró manualmente el acople hacia la derecha mirando de
 La lectura absoluta previa, con marcas alineadas antes de desconectar, era −47 220. El cambio observado es +7404 cuentas. Usando 3200 cuentas por vuelta del motor y la reductora 50:1, eso equivale teóricamente a +16,66° en la salida. Un giro de 90° requeriría aproximadamente 40 000 cuentas.
 
 La lectura demuestra que el controlador reporta una diferencia de posición tras la manipulación sin alimentación. No valida todavía que el acople se haya desplazado exactamente 90°. El ángulo se estimó visualmente y no se verificó contra las marcas con instrumento. También quedan por confirmar experimentalmente la escala y el signo en la salida de la reductora. No se modifica el cero configurado del controlador.
+
+## Estabilidad de la segunda lectura con el driver deshabilitado
+
+Tras los ensayos de corriente, se consultó MS[1] a 100 Hz durante 10 s. Las 1.000 respuestas indicaron 211.220 cuentas y velocidad cero, todas dentro de su periodo de 10 ms. MO=0 antes y después, IC[0]=0 y QE[4]=3.200. Sin comandos de giro ni cambios de configuración. Traza en la Pi, reposo-6mg6gilc.csv.
+
+Una posición constante también es compatible con un registro congelado. Para comprobar seguimiento externo, mantener la electrónica alimentada y disponer de un montaje protegido con inhibición independiente de movimiento. Con referencia angular de salida, registrar tres ciclos desde un cero local hasta +9°, centro, −9° y centro. Se esperan 4.000 cuentas en magnitud por lado con EG17-G50. Medir signo, error de retorno y respuesta a la inversión. No usar la posición de esta sesión como cero absoluto. La evaluación de redundancia requiere comparar con el AMT y estudiar fallos comunes, pérdida de referencia y desacople mecánico.
