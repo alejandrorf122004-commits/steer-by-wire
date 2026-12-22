@@ -84,3 +84,5 @@ Cero confirmado tras rehacer las marcas. En tmpi829l7eh.csv se guardaron 755 mue
 El operador confirmó que movió la palanca. No se conoce el instante exacto del giro respecto a la última muestra. En la comprobación posterior persistía ERROR-WARNING y una consulta MS[1] agotó el tiempo de espera. No se pudo verificar la posición final ni atribuir el fallo al movimiento.
 
 Antes de comparar con el driver activo, can0 indicó ERROR-PASSIVE (contador de estado pasivo en 3). La consulta MO sin datos agotó el plazo de respuesta. No se envió habilitación. Queda pendiente verificar alimentación y señalización del controlador con el eje quieto.
+
+El operador observó el LED verde, sin distinguir el patrón de brillo. Tras reiniciar únicamente can0 a 500 kbit/s, la interfaz volvió a ERROR-ACTIVE y el nodo respondió MO=0. Esta recuperación no identifica la causa del corte ni acredita estabilidad.
