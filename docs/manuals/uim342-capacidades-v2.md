@@ -122,3 +122,11 @@ UIM4247CM, UIM342H02P, nodo 5 y EG17-G50. Sin orden de giro. Con MO=0 se leyó M
 Se confirmó MO=0 al terminar y velocidad cero en las muestras. Hubo una diferencia de 18 cuentas entre la lectura inicial y la primera lectura habilitada. No se aisló su causa. El controlador acepta cambios de consigna en reposo sin deshabilitación intermedia. DV[1] expresa la consigna, no la corriente medida. La reducción de reposo puede afectar el esfuerzo. No se comprobó el ajuste durante el giro, el ancho de banda ni un par con signo.
 
 Siguiente ensayo propuesto: medir en un montaje instrumentado el esfuerzo para iniciar el giro con dos consignas, con igual radio, tiempo de espera y sentido. Incluir referencia sin potencia para estimar la contribución pasiva del conjunto.
+
+## Cambio de corriente durante movimiento en ambos sentidos
+
+Se ordenaron +16.000 y −16.000 cuentas (36° nominales por tramo con EG17-G50), a 3.200 cuentas/s y rampas de 1 s. Sin volante ni carga externa. En cada tramo, a los 1,8 s se redujo MT[1] de 1,6 a 1,2 A y a los 3,8 s se restauró a 1,6 A. Los cuatro cambios recibieron acuse y se verificaron leyendo MT[1] y DV[1] sin deshabilitar entre cambios.
+
+En las 1.200 muestras periódicas se registraron tiempo, sentido, posición y velocidad. Entre 1,5 y 4,1 s de cada tramo la velocidad reportada mantuvo su magnitud de 3.200 cuentas/s. Posición inicial 210.211, extremo 226.211 y retorno 210.211. Tras MO=0 se leyeron 210.212 cuentas y velocidad cero. Se comprobó MT[1]=16 y se restauró SP a cero. Traza en la Pi en corriente.zxWpLG/datos.csv.
+
+El resultado demuestra actualización de consigna durante el giro. Queda por medir la corriente física y el esfuerzo de salida. Cambiar la magnitud de la corriente no demuestra capacidad de imponer par con signo. Para comparar dureza, medir el par de arranque con el conjunto fijo, brazo conocido y dinamómetro, incluyendo referencia sin potencia y manteniendo constante el tiempo en reposo.
