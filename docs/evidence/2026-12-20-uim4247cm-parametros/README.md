@@ -86,3 +86,7 @@ El operador confirmó que movió la palanca. No se conoce el instante exacto del
 Antes de comparar con el driver activo, can0 indicó ERROR-PASSIVE (contador de estado pasivo en 3). La consulta MO sin datos agotó el plazo de respuesta. No se envió habilitación. Queda pendiente verificar alimentación y señalización del controlador con el eje quieto.
 
 El operador observó el LED verde, sin distinguir el patrón de brillo. Tras reiniciar únicamente can0 a 500 kbit/s, la interfaz volvió a ERROR-ACTIVE y el nodo respondió MO=0. Esta recuperación no identifica la causa del corte ni acredita estabilidad.
+
+### Recuperación y diagnóstico
+
+Tras recuperar can0 se consultó ER[0] (00 00 00 00 00 00) y MS[0] (00 38 01 00 00 00 00 00), sin error reportado en ese momento. No se borraron registros. El [manual UIM342](../../manuals/UIM342_V6.05.pdf) distingue borrar información de errores (ER[0]=0), limpiar indicadores (MS[0]=0) y resolver un atasco (§3.7). Ninguna de esas acciones restablece el bus de la Pi. En [SocketCAN](https://docs.kernel.org/networking/can.html) restart-ms automatiza la recuperación de BUS-OFF. No se observó BUS-OFF en estos cortes. Para el banco se propone registrar el estado antes de recuperar la interfaz y verificar nodo y posición sin reanudar movimiento automáticamente.
