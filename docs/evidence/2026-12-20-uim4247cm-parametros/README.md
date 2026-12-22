@@ -64,3 +64,7 @@ Con EG17-G50 instalada y las marcas del acople y la carcasa alineadas según obs
 ### Ventana de movimiento externo de 10 s
 
 En externo-t6c3eq5l.csv, entre los índices 5000 y 6000 (50,001 a 60,001 s), MO=0 en ambos extremos. MS[1] pasó de 211.187 a 208.773 cuentas con mínimo de 173.954. Respecto al cero visual de 211.219, la excursión negativa equivale nominalmente a 83,85°. Falta contraste angular externo. La captura continua se interrumpió tras el índice 6140 por tiempo de espera agotado. CAN quedó en ERROR-WARNING, causa sin determinar.
+
+### Revisión de la captura completa
+
+El operador realizó varios recorridos libres. Las 6.141 muestras disponibles hasta 61,40 s muestran una inversión superior a 900 cuentas (2,025°). La posición bajó hasta 173.954 (−83,85° a 55,09 s) y subió hasta 231.127 (+44,79° a 61,14 s). La captura terminó antes de confirmar otra inversión. Los ángulos son estimaciones por relación nominal. Aunque cambió la posición, la velocidad de MS[1] permaneció en cero en todas las muestras. Para evaluar el amortiguamiento se deberá contrastar la velocidad calculada por diferencias de posición y tiempo con una referencia externa. Queda pendiente aclarar el corte CAN y repetir recorridos de amplitud conocida.
