@@ -90,3 +90,7 @@ El operador observó el LED verde, sin distinguir el patrón de brillo. Tras rei
 ### Recuperación y diagnóstico
 
 Tras recuperar can0 se consultó ER[0] (00 00 00 00 00 00) y MS[0] (00 38 01 00 00 00 00 00), sin error reportado en ese momento. No se borraron registros. El [manual UIM342](../../manuals/UIM342_V6.05.pdf) distingue borrar información de errores (ER[0]=0), limpiar indicadores (MS[0]=0) y resolver un atasco (§3.7). Ninguna de esas acciones restablece el bus de la Pi. En [SocketCAN](https://docs.kernel.org/networking/can.html) restart-ms automatiza la recuperación de BUS-OFF. No se observó BUS-OFF en estos cortes. Para el banco se propone registrar el estado antes de recuperar la interfaz y verificar nodo y posición sin reanudar movimiento automáticamente.
+
+### Velocidad media estimada en giro externo
+
+En externo-t6c3eq5l.csv la diferencia de posición multiplicada por 360/160.000 y dividida entre los tiempos de recepción da −16,46 °/s entre índices 5000 y 5509 y +21,26 °/s entre 5509 y 6114. El campo de velocidad de MS[1] permaneció en cero. Son medias de salida nominales, incluidas las pausas. El manual §3.8 llama al campo SP velocidad actual sin precisar que proceda del encoder. Los ensayos con MO=1 y movimiento ordenado no aíslan el efecto de habilitar. Para distinguirlo se necesita giro externo instrumentado y protegido con MO=1 sin consigna de giro.
