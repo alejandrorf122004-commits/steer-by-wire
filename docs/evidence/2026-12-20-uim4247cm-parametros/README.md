@@ -72,3 +72,7 @@ El operador realizó varios recorridos libres. Las 6.141 muestras disponibles ha
 ### Diagnóstico posterior al corte
 
 El operador indicó que no desconectó el banco. CAN seguía en ERROR-WARNING, con una transición a advertencia, una a estado pasivo y cero bus-off. Después de 100 consultas volvió a ERROR-ACTIVE sin reinicio. En una captura posterior de 10 s a 100 Hz se obtuvieron 1.000 posiciones iguales a 210.210 con MO=0 en los controles y sin aumento de esos contadores. Se desconoce la causa. Antes de interpretar otro recorrido hay que contrastar las marcas con el cero anterior (211.219).
+
+### Nueva referencia tras perder la marca
+
+Se adoptaron 210.210 cuentas como 0° local de la siguiente prueba (tres lecturas idénticas, MO=0). El eje no se accionó y se conservó el origen interno. La nueva referencia está 1.009 cuentas por debajo de la anterior. Ángulo nominal en grados = (lectura − 210.210) × 360 / 160.000. Pendiente rehacer la marca y verificar la lectura al reconectar.
