@@ -60,3 +60,7 @@ Una posición constante también es compatible con un registro congelado. Para c
 ### Cero visual confirmado
 
 Con EG17-G50 instalada y las marcas del acople y la carcasa alineadas según observación del operador, MO=0 y tres consultas consecutivas MS[1] devolvieron 01 00 00 00 13 39 03 00. Se adoptan 211.219 cuentas como cero local exclusivamente para esta sesión. Se conserva el origen interno. No se ha comprobado aún el seguimiento externo.
+
+### Ventana de movimiento externo de 10 s
+
+En externo-t6c3eq5l.csv, entre los índices 5000 y 6000 (50,001 a 60,001 s), MO=0 en ambos extremos. MS[1] pasó de 211.187 a 208.773 cuentas con mínimo de 173.954. Respecto al cero visual de 211.219, la excursión negativa equivale nominalmente a 83,85°. Falta contraste angular externo. La captura continua se interrumpió tras el índice 6140 por tiempo de espera agotado. CAN quedó en ERROR-WARNING, causa sin determinar.
