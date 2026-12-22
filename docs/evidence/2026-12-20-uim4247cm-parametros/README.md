@@ -94,3 +94,7 @@ Tras recuperar can0 se consultó ER[0] (00 00 00 00 00 00) y MS[0] (00 38 01 00 
 ### Velocidad media estimada en giro externo
 
 En externo-t6c3eq5l.csv la diferencia de posición multiplicada por 360/160.000 y dividida entre los tiempos de recepción da −16,46 °/s entre índices 5000 y 5509 y +21,26 °/s entre 5509 y 6114. El campo de velocidad de MS[1] permaneció en cero. Son medias de salida nominales, incluidas las pausas. El manual §3.8 llama al campo SP velocidad actual sin precisar que proceda del encoder. Los ensayos con MO=1 y movimiento ordenado no aíslan el efecto de habilitar. Para distinguirlo se necesita giro externo instrumentado y protegido con MO=1 sin consigna de giro.
+
+### Comprobación del cableado durante 30 segundos
+
+Tras reiniciar can0 se recuperaron 200 lecturas estables. En la ventana posterior de 30 segundos a 100 Hz se recibieron 3.000 respuestas de posición entre 210.210 y 210.212 cuentas. MO=0 al inicio y en los controles de cada segundo. La interfaz permaneció en ERROR-ACTIVE en ambas comprobaciones, con contadores de advertencia, pasivo y bus-off sin cambios (3, 4, 0). Traza cable-fm3gduwq.csv. No se reprodujo el corte. Pendiente confirmar qué tramos del cable se manipularon durante la captura.
