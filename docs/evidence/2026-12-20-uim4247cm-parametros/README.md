@@ -76,3 +76,7 @@ El operador indicó que no desconectó el banco. CAN seguía en ERROR-WARNING, c
 ### Nueva referencia tras perder la marca
 
 Se adoptaron 210.210 cuentas como 0° local de la siguiente prueba (tres lecturas idénticas, MO=0). El eje no se accionó y se conservó el origen interno. La nueva referencia está 1.009 cuentas por debajo de la anterior. Ángulo nominal en grados = (lectura − 210.210) × 360 / 160.000. Pendiente rehacer la marca y verificar la lectura al reconectar.
+
+### Segundo corte durante la captura externa
+
+Cero confirmado tras rehacer las marcas. En tmpi829l7eh.csv se guardaron 755 muestras idénticas (210.210 cuentas, velocidad cero) hasta 7,541 s. La consulta programada para 7,55 s agotó la espera de 20 ms. MO=0 en los controles previos. CAN pasó de ERROR-ACTIVE a ERROR-WARNING. Los contadores de advertencia y estado pasivo aumentaron de 1 a 2 cada uno, sin bus-off. No se observó desplazamiento antes del corte. Falta contrastar con el instante del primer giro físico y revisar alimentación y enlace CAN.
