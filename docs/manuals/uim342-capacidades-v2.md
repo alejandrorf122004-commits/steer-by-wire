@@ -108,3 +108,17 @@ Las páginas 7 y 8 del [manual](UIM342_V6.05.pdf) muestran conexiones externas. 
 Un diodo común en antiparalelo con la alimentación queda bloqueado cuando sube la tensión positiva. Uno en serie puede impedir el retorno hacia la fuente y dejar la energía del lado del controlador. Los diodos de protección contra polarización inversa de fuentes en serie cumplen otra función. No se confirmó que los adaptadores admitan conexión en serie. No se modifica el banco. Falta confirmar con el fabricante la tensión transitoria admisible y el método de gestión de energía recomendado.
 
 Referencias de diseño: [TDK-Lambda, diodos externos](https://blog.uk.tdk-lambda.com/uk/2014/07/18/when-should-external-diodes-be-used-with-a-power-supply/) y [Texas Instruments, energía regenerada y capacitancia](https://www.ti.com/content/dam/videos/external-videos/en-us/8/3816841626001/6265440667001.mp4/subassets/motor_drivers_voltage_margin_and_bulk_capacitance_precision_labs_1.pdf#page=11).
+
+## Ensayo de corriente en reposo con el driver habilitado
+
+UIM4247CM, UIM342H02P, nodo 5 y EG17-G50. Sin orden de giro. Con MO=0 se leyó MT[1]=16 y MT[2]=50 %. Se habilitó el driver una vez y se ajustó MT[1] a 12 y luego a 16. Tras 100 ms por ajuste se verificaron los registros por CAN. Los datos se expresan en hexadecimal.
+
+| MO | MT[1] | DV[1] | Consigna de trabajo | MS[1] posición |
+|---|---|---|---|---:|
+| 0 | 011000 | 0110000000 | 1,6 A | 210193 |
+| 1 | 010C00 | 010C000000 | 1,2 A | 210211 |
+| 1 | 011000 | 0110000000 | 1,6 A | 210211 |
+
+Se confirmó MO=0 al terminar y velocidad cero en las muestras. Hubo una diferencia de 18 cuentas entre la lectura inicial y la primera lectura habilitada. No se aisló su causa. El controlador acepta cambios de consigna en reposo sin deshabilitación intermedia. DV[1] expresa la consigna, no la corriente medida. La reducción de reposo puede afectar el esfuerzo. No se comprobó el ajuste durante el giro, el ancho de banda ni un par con signo.
+
+Siguiente ensayo propuesto: medir en un montaje instrumentado el esfuerzo para iniciar el giro con dos consignas, con igual radio, tiempo de espera y sentido. Incluir referencia sin potencia para estimar la contribución pasiva del conjunto.
